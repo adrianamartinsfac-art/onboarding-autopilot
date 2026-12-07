@@ -1,0 +1,296 @@
+{
+ "session": 8,
+ "day": 3,
+ "title": "All about delivery",
+ "subtitle": "AWB, couriers, tracking and POD",
+ "slides": [
+  {
+   "type": "title"
+  },
+  {
+   "type": "bullets",
+   "title": "Agenda",
+   "bullets": [
+    {
+     "text": "1 · The AWB: every parcel's ID"
+    },
+    {
+     "text": "2 · Our couriers"
+    },
+    {
+     "text": "3 · Reading the tracking"
+    },
+    {
+     "text": "4 · Delivery questions, answered"
+    },
+    {
+     "text": "5 · Activity: scavenger hunt"
+    },
+    {
+     "text": "6 · Q&A"
+    }
+   ]
+  },
+  {
+   "type": "section",
+   "number": "1",
+   "title": "The AWB"
+  },
+  {
+   "type": "bullets",
+   "title": "What's an AWB?",
+   "bullets": [
+    {
+     "text": "AWB = air waybill = the tracking number",
+     "src": [
+      "OV:AWB"
+     ]
+    },
+    {
+     "text": "Every order and every return has one. One order can have more than one",
+     "src": [
+      "OV:AWB"
+     ]
+    },
+    {
+     "text": "Find it in Shopify, with the order",
+     "src": [
+      "OV:Shopify"
+     ]
+    },
+    {
+     "text": "\"Where's my order?\" → give the AWB + the courier's tracking link, and explain the status in simple words, no jargon",
+     "src": [
+      "GL:Where is my order?"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "section",
+   "number": "2",
+   "title": "Our couriers"
+  },
+  {
+   "type": "two_col",
+   "title": "Who ships what",
+   "left_head": "AGLAIA",
+   "right_head": "KAIROS",
+   "rows": [
+    {
+     "left": "Ships from the Netherlands warehouse",
+     "right": "New Jersey warehouse (US orders) · Netherlands warehouse (all other orders)",
+     "src": [
+      "OV:Ships from"
+     ]
+    },
+    {
+     "left": "FedEx, worldwide",
+     "right": "UPS inside the US · FedEx for international orders",
+     "src": [
+      "OV:Courier"
+     ]
+    },
+    {
+     "left": "Delivery: EU 1–3 business days · UK & US 2–4 · rest of world 3–7",
+     "right": "US standard 3–5 business days · US express 1–2 · international 4–8",
+     "src": [
+      "OV:Delivery time (after shipping)"
+     ]
+    },
+    {
+     "left": "Signature: always (FedEx). Anyone at the address can sign",
+     "right": "UPS: only for orders over $500. FedEx: always, anyone at the address",
+     "src": [
+      "OV:Signature on delivery"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "section",
+   "number": "3",
+   "title": "Reading the tracking"
+  },
+  {
+   "type": "two_col",
+   "title": "Tracking words you'll meet",
+   "left_head": "Word",
+   "right_head": "What it means",
+   "rows": [
+    {
+     "left": "Label created",
+     "right": "NOT a pick-up scan: the parcel may still be at the warehouse",
+     "src": [
+      "GL:Label created, no movement",
+      "OV:Pick-up scan"
+     ]
+    },
+    {
+     "left": "Pick-up scan",
+     "right": "The courier's first scan: the parcel really left the warehouse",
+     "src": [
+      "OV:Pick-up scan"
+     ]
+    },
+    {
+     "left": "Dark period",
+     "right": "Up to 4 business days with no tracking update while the parcel moves between couriers. Normal, not lost",
+     "src": [
+      "OV:Dark period"
+     ]
+    },
+    {
+     "left": "Access Point",
+     "right": "A UPS shop where the parcel waits if nobody was home. The address is in the tracking",
+     "src": [
+      "OV:Access Point"
+     ]
+    },
+    {
+     "left": "POD",
+     "right": "Proof of delivery: where and to whom the courier delivered (signature or photo)",
+     "src": [
+      "OV:POD"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "No tracking movement? Count business days",
+   "steps": [
+    {
+     "head": "1–4 business days",
+     "text": "Reassure: dark period. Template 'No movement: reassure'",
+     "src": [
+      "GL:No tracking movement",
+      "TP:No movement: reassure"
+     ]
+    },
+    {
+     "head": "5–6 business days",
+     "text": "DS ticket 'Tracking check'",
+     "src": [
+      "GL:No tracking movement"
+     ]
+    },
+    {
+     "head": "7+ business days",
+     "text": "Lost package process (P4)",
+     "src": [
+      "GL:No tracking movement"
+     ]
+    },
+    {
+     "head": "Label only, 3+ business days",
+     "text": "Website orders: Brand ticket 'Was it shipped?' (P4 step 2)",
+     "src": [
+      "GL:Label created, no movement"
+     ]
+    },
+    {
+     "head": "Marketplace",
+     "text": "Kairos Amazon / TikTok orders: Marketplace Team (Slack workflow 'Marketplace case')",
+     "src": [
+      "GL:No tracking movement",
+      "GL:Label created, no movement",
+      "OV:Where it sells"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "section",
+   "number": "4",
+   "title": "Delivery questions, answered"
+  },
+  {
+   "type": "two_col",
+   "title": "\"Can I…?\"",
+   "left_head": "The customer asks",
+   "right_head": "What we do",
+   "rows": [
+    {
+     "left": "\"I missed the delivery\"",
+     "right": "FedEx tries 3 times, then a pickup point nearby. UPS (Kairos): no second try, the nearest Access Point",
+     "src": [
+      "GL:Missed delivery"
+     ]
+    },
+    {
+     "left": "\"Leave it with my neighbour\" / \"deliver another day\"",
+     "right": "Website orders: the customer manages it on the courier's website. We never change delivery options for them",
+     "src": [
+      "GL:Change delivery date / leave with neighbour"
+     ]
+    },
+    {
+     "left": "\"Customs wants my ID / tax number\"",
+     "right": "The customer sends them to the courier directly. No update for 3 business days → DS ticket",
+     "src": [
+      "GL:Customs hold"
+     ]
+    },
+    {
+     "left": "\"I only got part of my order\"",
+     "right": "One order can arrive in more than one parcel: check every AWB. Template 'Order in 2 parcels'",
+     "src": [
+      "GL:Where is my order?",
+      "P5.2",
+      "TP:Order in 2 parcels"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "two_col",
+   "title": "Duties at the door?",
+   "left_head": "AGLAIA",
+   "right_head": "KAIROS",
+   "rows": [
+    {
+     "left": "Duties always included in the price (DDP). The customer never pays at the door",
+     "right": "US: sales tax at checkout, no duties. Outside the US: the customer pays duties at delivery (DDU)",
+     "src": [
+      "OV:Duties & taxes"
+     ]
+    },
+    {
+     "left": "Asked to pay? Should never happen: photo of the request → DS ticket to cancel the charge",
+     "right": "Outside the US the duties are theirs. Refuses to pay → RTO (P3)",
+     "src": [
+      "GL:Asked to pay duties"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "activity",
+   "title": "Scavenger hunt: track it!",
+   "bullets": [
+    {
+     "text": "Your trainer gives each pair 4 practice AWBs"
+    },
+    {
+     "text": "For each one: which courier? What's the latest status? Is it moving?"
+    },
+    {
+     "text": "Decide: reassure, DS ticket 'Tracking check', or P4? Count business days",
+     "src": [
+      "GL:No tracking movement"
+     ]
+    },
+    {
+     "text": "Explain it to the class like you would to a customer: simple words, no jargon"
+    }
+   ]
+  },
+  {
+   "type": "section",
+   "number": "6",
+   "title": "Q&A",
+   "subtitle": "Stuck later? Ask Nimbo Buddy in #ask-nimbo"
+  }
+ ]
+}

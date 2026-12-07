@@ -1,0 +1,287 @@
+{
+ "session": 4,
+ "day": 2,
+ "title": "Salesforce deep dive",
+ "subtitle": "Cases, statuses and child cases (CC)",
+ "slides": [
+  {
+   "type": "title"
+  },
+  {
+   "type": "bullets",
+   "title": "Agenda",
+   "bullets": [
+    {
+     "text": "1 · What Salesforce does for us"
+    },
+    {
+     "text": "2 · Cases: one issue, one case"
+    },
+    {
+     "text": "3 · Child cases (CC): asking another team"
+    },
+    {
+     "text": "4 · Case statuses: On hold, Pending and your backlog"
+    },
+    {
+     "text": "5 · Activity: case flow"
+    },
+    {
+     "text": "6 · Q&A"
+    }
+   ]
+  },
+  {
+   "type": "section",
+   "number": "1",
+   "title": "What Salesforce does for us"
+  },
+  {
+   "type": "bullets",
+   "title": "Salesforce in one slide",
+   "bullets": [
+    {
+     "text": "Every contact goes in Salesforce: cases from email, chat and calls",
+     "src": [
+      "OV:Salesforce",
+      "P16.1",
+      "OV:4"
+     ]
+    },
+    {
+     "text": "Child cases (CC) to ask other teams for help, and our templates",
+     "src": [
+      "OV:Salesforce"
+     ]
+    },
+    {
+     "text": "We own the case from start to end",
+     "src": [
+      "OV:Customer Care (us)"
+     ]
+    },
+    {
+     "text": "Golden rule 4: log every contact, even calls you made yourself",
+     "src": [
+      "OV:4"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "section",
+   "number": "2",
+   "title": "Cases: one issue, one case"
+  },
+  {
+   "type": "steps",
+   "title": "Where does this contact go? (P16)",
+   "steps": [
+    {
+     "head": "Same issue?",
+     "text": "An existing case for the same issue → add to it",
+     "src": [
+      "P16.1"
+     ]
+    },
+    {
+     "head": "New issue?",
+     "text": "New issue → new case",
+     "src": [
+      "P16.1"
+     ]
+    },
+    {
+     "head": "Wrote twice?",
+     "text": "Two cases about the same issue → answer in the oldest, link and close the new one",
+     "src": [
+      "P16.5",
+      "GL:Customer wrote twice"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "section",
+   "number": "3",
+   "title": "Child cases (CC)"
+  },
+  {
+   "type": "bullets",
+   "title": "What is a CC (child case)?",
+   "bullets": [
+    {
+     "text": "A case opened from the customer's case to ask another team for help: DS, Refunds, Fraud, Brand, Tech",
+     "src": [
+      "OV:CC (child case)"
+     ]
+    },
+    {
+     "text": "'DS ticket', 'Brand ticket', 'Refund ticket'… all mean a CC to that team",
+     "src": [
+      "OV:CC (child case)"
+     ]
+    },
+    {
+     "text": "Before you open one: check that one isn't already open. Customer wrote twice? Don't open a second CC",
+     "src": [
+      "P16.3",
+      "GL:Customer wrote twice"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "two_col",
+   "title": "Which team gets the CC?",
+   "left_head": "CC to…",
+   "right_head": "For",
+   "rows": [
+    {
+     "left": "DS (Delivery Support)",
+     "right": "Anything with a courier: tracking checks, investigations, lost parcels, RTO",
+     "src": [
+      "OV:Delivery Support (DS)"
+     ]
+    },
+    {
+     "left": "Refund",
+     "right": "Every manual refund, with the refund reason",
+     "src": [
+      "OV:Refunds Team"
+     ]
+    },
+    {
+     "left": "Fraud",
+     "right": "Blocked accounts, payment checks, chargebacks. They answer within 24 business hours",
+     "src": [
+      "OV:Fraud Team"
+     ]
+    },
+    {
+     "left": "Brand",
+     "right": "Stock, 'was it shipped?', cancellations in packing, exceptions",
+     "src": [
+      "OV:Brand Contact"
+     ]
+    },
+    {
+     "left": "Tech",
+     "right": "Website bugs, login problems, changing a customer's email",
+     "src": [
+      "OV:Tech Support"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "section",
+   "number": "4",
+   "title": "Case statuses"
+  },
+  {
+   "type": "steps",
+   "title": "Case statuses",
+   "steps": [
+    {
+     "head": "New",
+     "text": "Not picked up yet",
+     "src": [
+      "OV:Case statuses"
+     ]
+    },
+    {
+     "head": "Open",
+     "text": "You're working on it",
+     "src": [
+      "OV:Case statuses"
+     ]
+    },
+    {
+     "head": "On hold",
+     "text": "Waiting for another team's reply",
+     "src": [
+      "OV:Case statuses"
+     ]
+    },
+    {
+     "head": "Pending",
+     "text": "Waiting for the customer's reply",
+     "src": [
+      "OV:Case statuses"
+     ]
+    },
+    {
+     "head": "Solved",
+     "text": "The customer has their answer. If they reply, the case reopens",
+     "src": [
+      "OV:Case statuses"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "On hold or Pending?",
+   "bullets": [
+    {
+     "text": "Opened a CC? Put the customer's case 'On hold': waiting for another team's reply. Always with a follow-up date",
+     "src": [
+      "P16.3",
+      "OV:On hold"
+     ]
+    },
+    {
+     "text": "The team answers → update the customer the same day",
+     "src": [
+      "P16.4"
+     ]
+    },
+    {
+     "text": "Waiting for the customer's reply? 'Pending'. No reply? Template 'Closing in 48h'",
+     "src": [
+      "OV:Pending",
+      "TP:Closing in 48h"
+     ]
+    },
+    {
+     "text": "No news from the team yet? Template 'Still working on it'",
+     "src": [
+      "TP:Still working on it"
+     ]
+    },
+    {
+     "text": "Your backlog = your open cases that still need an action or a reply",
+     "src": [
+      "OV:Backlog"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "activity",
+   "title": "Case flow: where does it go?",
+   "bullets": [
+    {
+     "text": "Your trainer reads 5 customer messages. For each one: existing case or new case? CC or not? Which team?"
+    },
+    {
+     "text": "Then open the case in Salesforce together, with your trainer"
+    },
+    {
+     "text": "Bonus: the same customer writes twice. What do you do?",
+     "src": [
+      "P16.5"
+     ]
+    }
+   ],
+   "notes": "Mix: a refund question (CC Refund), a lost parcel (CC DS), a login problem (CC Tech), a follow-up on an open case (add to it), a duplicate (answer the oldest, close the new one)."
+  },
+  {
+   "type": "section",
+   "number": "6",
+   "title": "Q&A",
+   "subtitle": "Stuck later? Ask Nimbo Buddy in #ask-nimbo"
+  }
+ ]
+}

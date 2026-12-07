@@ -1,0 +1,313 @@
+{
+ "session": 13,
+ "day": 6,
+ "title": "Lost & missing",
+ "subtitle": "Lost package, missing item, empty box, lost return (P4–P6)",
+ "slides": [
+  {
+   "type": "title"
+  },
+  {
+   "type": "bullets",
+   "title": "Agenda",
+   "bullets": [
+    {
+     "text": "1 · Lost or just delayed?"
+    },
+    {
+     "text": "2 · Lost package (P4)"
+    },
+    {
+     "text": "3 · Missing item or empty box (P5)"
+    },
+    {
+     "text": "4 · Lost return (P6)"
+    },
+    {
+     "text": "5 · Activity: what's your next step?"
+    },
+    {
+     "text": "6 · Q&A"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Before anything else",
+   "bullets": [
+    {
+     "text": "Lost package, empty box, lost return: ALWAYS check for a chargeback first",
+     "src": [
+      "DT:Day 6",
+      "P4.1",
+      "P5.1",
+      "P6.1"
+     ]
+    },
+    {
+     "text": "Chargeback found → P11, stop here. Template 'Chargeback open'",
+     "src": [
+      "P4.1",
+      "TP:Chargeback open"
+     ]
+    },
+    {
+     "text": "Kairos marketplace orders: Marketplace Team (Slack workflow 'Marketplace case')",
+     "src": [
+      "GL:Delivered, not received",
+      "GL:Empty box / missing item"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "section",
+   "number": "1",
+   "title": "Lost or just delayed?"
+  },
+  {
+   "type": "two_col",
+   "title": "Read the tracking first (P4)",
+   "left_head": "Tracking shows",
+   "right_head": "Next step",
+   "rows": [
+    {
+     "left": "Label created, no pick-up scan for 3+ business days",
+     "right": "Brand ticket 'Was it shipped?'. Shipped → DS ticket 'Investigation'. Not shipped → cancel or wait, as the brand says",
+     "src": [
+      "P4.2"
+     ]
+    },
+    {
+     "left": "Pick-up scan, but no movement for 7+ business days",
+     "right": "DS ticket 'Investigation'",
+     "src": [
+      "P4.3"
+     ]
+    },
+    {
+     "left": "Delivered, but the customer doesn't have it",
+     "right": "Check the POD (next slide)",
+     "src": [
+      "P4.4"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "section",
+   "number": "2",
+   "title": "Lost package (P4)"
+  },
+  {
+   "type": "steps",
+   "title": "\"It says delivered, but I don't have it\"",
+   "steps": [
+    {
+     "head": "POD",
+     "text": "UPS: is there a photo? Do they recognise the place? Check Access Points. FedEx: POD address = shipping address → we can't investigate; explain kindly",
+     "src": [
+      "P4.4"
+     ]
+    },
+    {
+     "head": "Look around",
+     "text": "Ask them to check with neighbours, building reception and family",
+     "src": [
+      "P4.5"
+     ]
+    },
+    {
+     "head": "Investigate",
+     "text": "Still missing → DS ticket 'Investigation'. DS answers within 5 business days",
+     "src": [
+      "P4.5"
+     ]
+    },
+    {
+     "head": "Outcome",
+     "text": "Positive → DS asks Refunds for the refund (or a reship). Negative → explain kindly; disagrees → Senior",
+     "src": [
+      "P4.6"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "two_col",
+   "title": "Templates for each step",
+   "left_head": "Moment",
+   "right_head": "Template",
+   "rows": [
+    {
+     "left": "Shows delivered, the customer doesn't have it",
+     "right": "'Lost: first contact (POD)'",
+     "src": [
+      "TP:Lost: first contact (POD)"
+     ]
+    },
+    {
+     "left": "The customer recognises the location",
+     "right": "'Lost: POD recognised'",
+     "src": [
+      "TP:Lost: POD recognised"
+     ]
+    },
+    {
+     "left": "DS investigation opened",
+     "right": "'Lost: investigation started'",
+     "src": [
+      "TP:Lost: investigation started"
+     ]
+    },
+    {
+     "left": "Positive / negative outcome",
+     "right": "'Lost: refund approved' / 'Lost: investigation denied'",
+     "src": [
+      "TP:Lost: refund approved",
+      "TP:Lost: investigation denied"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Aglaia Circle: the exception",
+   "bullets": [
+    {
+     "text": "Circle client, order under €2,000 and fewer than 3 goodwills in the last 12 months → you can ask for the refund straight away",
+     "src": [
+      "P4.7"
+     ]
+    },
+    {
+     "text": "Refund ticket, reason 'Lost parcel'. Otherwise → Senior approval",
+     "src": [
+      "P4.7"
+     ]
+    },
+    {
+     "text": "Always check the Circle tag in Shopify BEFORE you answer",
+     "src": [
+      "DT:Day 8",
+      "GL:Circle client (VIP)"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "section",
+   "number": "3",
+   "title": "Missing item or empty box (P5)"
+  },
+  {
+   "type": "steps",
+   "title": "Missing item / empty box, step by step",
+   "steps": [
+    {
+     "head": "Check",
+     "text": "Not cancelled? Not in a second parcel? Check every AWB on the order",
+     "src": [
+      "P5.2"
+     ]
+    },
+    {
+     "head": "Photos",
+     "text": "Outer box (all sides), label, inside. Template 'Missing item / empty box: photos'",
+     "src": [
+      "P5.3",
+      "TP:Missing item / empty box: photos"
+     ]
+    },
+    {
+     "head": "Box damaged?",
+     "text": "Damaged or re-taped → DS ticket 'Investigation'",
+     "src": [
+      "P5.4"
+     ]
+    },
+    {
+     "head": "Box fine?",
+     "text": "Brand ticket 'Was everything shipped?'. Brand says yes → DS ticket (they check the weight)",
+     "src": [
+      "P5.5"
+     ]
+    },
+    {
+     "head": "Outcome",
+     "text": "Positive → refund or reship (if in stock). Circle: same exception as P4",
+     "src": [
+      "P5.6"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "section",
+   "number": "4",
+   "title": "Lost return (P6)"
+  },
+  {
+   "type": "steps",
+   "title": "\"I sent it back but you didn't get it\"",
+   "steps": [
+    {
+     "head": "No pick-up scan",
+     "text": "Ask for the drop-off or pickup receipt. No receipt → Senior",
+     "src": [
+      "P6.2"
+     ]
+    },
+    {
+     "head": "Stuck 7+ business days",
+     "text": "Pick-up scan but no movement for 7 business days → DS ticket 'Investigation'",
+     "src": [
+      "P6.3"
+     ]
+    },
+    {
+     "head": "At the warehouse",
+     "text": "Not accepted after 3 business days → Brand ticket",
+     "src": [
+      "P6.4"
+     ]
+    },
+    {
+     "head": "Aglaia early refund",
+     "text": "Order under €1,000 → you can ask for the refund early (Refund ticket). Circle → same exception as P4",
+     "src": [
+      "P6.4"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "activity",
+   "title": "What's your next step?",
+   "bullets": [
+    {
+     "text": "Your trainer reads 6 situations: lost package, delivered-not-received, empty box, lost return…"
+    },
+    {
+     "text": "For each: what do you check first, and what's your next step?"
+    },
+    {
+     "text": "Which template would you send?"
+    },
+    {
+     "text": "Bonus: one of them is a Circle client. Does it change anything?",
+     "src": [
+      "P4.7"
+     ]
+    }
+   ],
+   "notes": "Make sure one case has a chargeback open (they should stop: P11) and one is a Circle client with an order under €2,000."
+  },
+  {
+   "type": "section",
+   "number": "6",
+   "title": "Q&A",
+   "subtitle": "Stuck later? Ask Nimbo Buddy in #ask-nimbo"
+  }
+ ]
+}

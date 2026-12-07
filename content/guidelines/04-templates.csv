@@ -1,0 +1,789 @@
+Category,Template,When to use,Text (copy this),AGLAIA notes,KAIROS notes
+0. HOW WE WRITE,Subject line,Every email,"Your contact with [Agent] at [Brand] | Order [Order]
+(after a call: Your call with [Agent] at [Brand] | Order [Order])",—,—
+0. HOW WE WRITE,Opening lines,"Pick one, after ""Hi [Name],""","This is [Agent] from [Brand], I hope you're having a lovely day.
+— This is [Agent] from [Brand], thank you for getting back to me.
+— This is [Agent] from [Brand], it was lovely speaking with you on the phone.","Aglaia: ""Dear [Name],"" is fine for Circle clients.",—
+0. HOW WE WRITE,Slow reply apology,We took more than 24h to answer,"First of all, I'm sorry for the wait. We've had a lot of messages this week, and I wanted to give yours proper attention.",—,—
+0. HOW WE WRITE,Closing lines,Every email,"If you need anything else, just reply to this email and I'll help you myself.
+
+Have a wonderful day,
+[Agent]
+[Brand] Customer Care",—,—
+0. HOW WE WRITE,Words we use,Always,"""Here's what I can do"" · ""I've already…"" · ""I'll update you by [date]"" · ""Thank you for your patience"" · the customer's name.","Aglaia: elegant, calm, never rushed.","Kairos: quick, confident, show product love (""enjoy your new pair!"")."
+0. HOW WE WRITE,Words we avoid,Never,"""Unfortunately"" at the start · ""That's our policy"" · ""There's nothing I can do"" · ""It's the courier's fault"" · internal words (AWB, DS, RTO, POC, ticket). Max 1 emoji, only in chat, only if the customer used one.",—,—
+0. HOW WE WRITE,Language not supported,Customer wrote in a language we don't support,"I hope you don't mind me replying in English, as we don't offer support in [Language] yet. I'll keep my message simple, and you're welcome to reply in English or in your own language.",—,—
+1. GENERAL,Please tell me more,Message is unclear,"Hi [Name],
+
+This is [Agent] from [Brand], I hope you're having a lovely day.
+
+Thank you for reaching out. I want to make sure I help you with exactly the right thing, so could you tell me a little more? For example, your order number and what happened.
+
+If you need anything else, just reply to this email and I'll help you myself.
+
+Have a wonderful day,
+[Agent]
+[Brand] Customer Care",—,—
+1. GENERAL,Still working on it,"Case on hold, no news yet","Hi [Name],
+
+This is [Agent] from [Brand], I hope you're having a lovely day.
+
+Just a quick note so you know I haven't forgotten you. I'm still waiting for an update from our team about order [Order], and I'll write to you as soon as I have news, by [Date] at the latest.
+
+If you need anything else, just reply to this email and I'll help you myself.
+
+Have a wonderful day,
+[Agent]
+[Brand] Customer Care",—,—
+1. GENERAL,Closing in 48h,We asked something and got no reply,"Hi [Name],
+
+This is [Agent] from [Brand], I hope you're having a lovely day.
+
+I'm checking in to see if you still need help with this. If I don't hear from you in the next 48 hours, I'll close this case, but you can reopen it anytime just by replying.
+
+If you need anything else, just reply to this email and I'll help you myself.
+
+Have a wonderful day,
+[Agent]
+[Brand] Customer Care",—,—
+1. GENERAL,Thank you for your kind words,Customer sent a compliment,"Hi [Name],
+
+Thank you so much for your lovely message, it truly made my day. It was a pleasure helping you, and thank you for your patience along the way.
+
+If you need anything else, just reply to this email and I'll help you myself.
+
+Have a wonderful day,
+[Agent]
+[Brand] Customer Care",—,—
+1. GENERAL,Order from another platform,"Order bought on Amazon, TikTok Shop or another site","Hi [Name],
+
+This is [Agent] from [Brand], I hope you're having a lovely day.
+
+I've looked for your order [Order], but I can only see orders placed on [Brand]'s own website and app. If you bought it on another platform (for example Amazon or TikTok Shop), their customer care team manages the order and returns, so please contact them directly. They'll be able to help you right away.
+
+If you need anything else, just reply to this email and I'll help you myself.
+
+Have a wonderful day,
+[Agent]
+[Brand] Customer Care",—,Kairos: Amazon/TikTok cases from our own channels → Slack workflow 'Marketplace case' instead.
+1. GENERAL,No order found,We can't find the order,"Hi [Name],
+
+This is [Agent] from [Brand], I hope you're having a lovely day.
+
+I've searched for your order with the details you shared, but I couldn't find it. Could you please send me the order number (it's in your confirmation email) or the email address you used to order? Then I'll check again straight away.
+
+If you need anything else, just reply to this email and I'll help you myself.
+
+Have a wonderful day,
+[Agent]
+[Brand] Customer Care",—,—
+1. GENERAL,Identity check failed,Email from an address that doesn't match the order (P1),"Hi [Name],
+
+This is [Agent] from [Brand], I hope you're having a lovely day.
+
+Thank you for your message. To protect your account, we can only share order details with the email address on the order. Please write to us from that address and we'll be happy to help.
+
+Have a wonderful day,
+[Agent]
+[Brand] Customer Care",—,—
+1. GENERAL,Unsubscribe,Still receiving newsletters,"Hi [Name],
+
+This is [Agent] from [Brand], I hope you're having a lovely day.
+
+I've removed [Email] from our newsletter list. It can take up to 48 hours for the emails to stop completely. In the future, you can also unsubscribe in one click with the link at the bottom of every newsletter.
+
+If you need anything else, just reply to this email and I'll help you myself.
+
+Have a wonderful day,
+[Agent]
+[Brand] Customer Care",—,—
+1. GENERAL,Delete account,Customer wants their data deleted,"Hi [Name],
+
+This is [Agent] from [Brand], I hope you're having a lovely day.
+
+To keep your data safe, account deletions are handled through our privacy form: [Link]. Once you send it, our team will delete your account and data within 30 days and confirm by email.
+
+If you need anything else, just reply to this email and I'll help you myself.
+
+Have a wonderful day,
+[Agent]
+[Brand] Customer Care",—,—
+1. GENERAL,Store purchase,Bought in the store,"Hi [Name],
+
+This is [Agent] from [Brand], I hope you're having a lovely day.
+
+Purchases made in our store are handled directly by the store team, so I've passed your message to them at [Store email]. They'll reply within 24 hours.
+
+If you need anything else, just reply to this email and I'll help you myself.
+
+Have a wonderful day,
+[Agent]
+[Brand] Customer Care",Aglaia: Paris store.,Kairos: New York store.
+2. BEFORE BUYING,Shipping costs & times,"""How much / how long?""","Hi [Name],
+
+This is [Agent] from [Brand], I hope you're having a lovely day.
+
+Orders are prepared within [2 / 3] business days, then delivered in [delivery time]. Shipping to [Country] costs [Amount]. You'll get a tracking link by email as soon as your order ships.
+
+If you need anything else, just reply to this email and I'll help you myself.
+
+Have a wonderful day,
+[Agent]
+[Brand] Customer Care","Aglaia: free over €300, €15 under, express €30. EU 1–3, UK/US 2–4, rest 3–7 business days.","Kairos: US $10 (3–5 business days), express $25 (1–2), international $40 (4–8)."
+2. BEFORE BUYING,We don't ship there,Country not on our list,"Hi [Name],
+
+This is [Agent] from [Brand], I hope you're having a lovely day.
+
+Thank you for your interest! I'm sorry, but we don't deliver to [Country] at the moment. You can always check the full list of countries on our Shipping page.
+
+If you need anything else, just reply to this email and I'll help you myself.
+
+Have a wonderful day,
+[Agent]
+[Brand] Customer Care",—,—
+2. BEFORE BUYING,No restock info,"""Will my size come back?""","Hi [Name],
+
+This is [Agent] from [Brand], I hope you're having a lovely day.
+
+I completely understand wanting this one! I'm afraid I can't see future stock, so I can't promise it will come back. The best way to know first is the 'Notify me' button on the product page, and you'll get an email the moment it's available.
+
+If you need anything else, just reply to this email and I'll help you myself.
+
+Have a wonderful day,
+[Agent]
+[Brand] Customer Care",Aglaia Circle Gold: offer their stylist's help.,"Kairos: every pair comes from a seller, so new sizes can appear anytime."
+2. BEFORE BUYING,Size help,"""Which size should I take?""","Hi [Name],
+
+This is [Agent] from [Brand], I hope you're having a lovely day.
+
+Great question! For this item, the size chart on the product page shows [details]. Based on what you told me, I'd suggest [Size]. And if it doesn't fit, you can return it within [window].
+
+If you need anything else, just reply to this email and I'll help you myself.
+
+Have a wonderful day,
+[Agent]
+[Brand] Customer Care","Aglaia: designer sizes vary, check the designer's chart.",Kairos: we use US sizes.
+2. BEFORE BUYING,Authenticity (before buying),"""Is it real?""","Hi [Name],
+
+This is [Agent] from [Brand], I hope you're having a lovely day.
+
+Absolutely. Every item we sell is 100% authentic. [Brand-specific line] If anything ever looks wrong when it arrives, contact us and we'll make it right.
+
+If you need anything else, just reply to this email and I'll help you myself.
+
+Have a wonderful day,
+[Agent]
+[Brand] Customer Care","Aglaia: ""Every piece comes directly from the designers.""","Kairos: ""Every pair is checked by our authentication team before it ships."""
+2. BEFORE BUYING,Price match: yes,Our price dropped within 7 days,"Hi [Name],
+
+This is [Agent] from [Brand], I hope you're having a lovely day.
+
+Good news: the price of your [Item] dropped within 7 days of your order, so I've requested a refund of the difference, [Amount], to your original payment method. You'll see it within 10 business days, depending on your bank.
+
+If you need anything else, just reply to this email and I'll help you myself.
+
+Have a wonderful day,
+[Agent]
+[Brand] Customer Care",Aglaia only. Once per customer.,Kairos: use 'Price match: no'.
+2. BEFORE BUYING,Price match: no,Cheaper elsewhere / Kairos,"Hi [Name],
+
+This is [Agent] from [Brand], I hope you're having a lovely day.
+
+I understand, and I'd love to help. We can't match prices from other shops, [Brand-specific line].
+
+If you need anything else, just reply to this email and I'll help you myself.
+
+Have a wonderful day,
+[Agent]
+[Brand] Customer Care","Aglaia: ""…but if our own price drops within 7 days of your order, we refund the difference.""","Kairos: ""…and prices on Kairos change with each seller, so the price you see is always the best one available at that moment."""
+2. BEFORE BUYING,Promo code honoured,"Forgot/failed code, within 48h","Hi [Name],
+
+This is [Agent] from [Brand], I hope you're having a lovely day.
+
+Thank you for letting me know so quickly! I've requested a refund of your [Code] discount, [Amount], to your original payment method. You'll see it within 10 business days, depending on your bank.
+
+If you need anything else, just reply to this email and I'll help you myself.
+
+Have a wonderful day,
+[Agent]
+[Brand] Customer Care",—,—
+2. BEFORE BUYING,Promo code not valid,"Expired, excluded item, minimum spend","Hi [Name],
+
+This is [Agent] from [Brand], I hope you're having a lovely day.
+
+I've checked your code [Code], and it can't be used for this order because [reason: it expired on (Date) / it doesn't apply to (brand) / the minimum spend is (Amount)]. I'm sorry for the disappointment.
+
+If you need anything else, just reply to this email and I'll help you myself.
+
+Have a wonderful day,
+[Agent]
+[Brand] Customer Care",—,—
+3. ORDERS & CANCELLATIONS,Order processing (not late),Inside processing time,"Hi [Name],
+
+This is [Agent] from [Brand], I hope you're having a lovely day.
+
+Your order [Order] is being prepared right now. We take up to [2 / 3] business days to get it ready, so it's right on time. As soon as it ships, you'll get an email with your tracking link.
+
+If you need anything else, just reply to this email and I'll help you myself.
+
+Have a wonderful day,
+[Agent]
+[Brand] Customer Care",—,"Kairos: ""Every pair is authenticated before it ships, which is why we take 3 business days."""
+3. ORDERS & CANCELLATIONS,Order delay: checking,"Delay, ticket open with the brand","Hi [Name],
+
+This is [Agent] from [Brand], I hope you're having a lovely day.
+
+I'm so sorry your order [Order] hasn't shipped yet. I've contacted our warehouse team to find out exactly what's happening, and I'll update you by [Date].
+
+If you need anything else, just reply to this email and I'll help you myself.
+
+Have a wonderful day,
+[Agent]
+[Brand] Customer Care",—,—
+3. ORDERS & CANCELLATIONS,Order delay: shipped + compensation,Delay solved,"Hi [Name],
+
+This is [Agent] from [Brand], I hope you're having a lovely day.
+
+Good news: your order [Order] is on its way! You can follow it here: [Tracking link]. I'm sorry for the wait. [Compensation line]
+
+If you need anything else, just reply to this email and I'll help you myself.
+
+Have a wonderful day,
+[Agent]
+[Brand] Customer Care","Aglaia: ""As a thank you for your patience, here's a 10% code for your next order: [Code].""","Kairos (paid express only): ""I've requested a refund of your express shipping, [Amount]."""
+3. ORDERS & CANCELLATIONS,Order cancelled: payment check,Payment security check failed,"Hi [Name],
+
+This is [Agent] from [Brand], I hope you're having a lovely day.
+
+I'm sorry for the confusion. When an order is placed, we run a standard security check on the payment. This time we didn't get a confirmation from your bank, so the order was cancelled automatically. Your money has already been sent back and will appear within 10 business days. I'd suggest checking with your bank, and then you're welcome to order again.
+
+If you need anything else, just reply to this email and I'll help you myself.
+
+Have a wonderful day,
+[Agent]
+[Brand] Customer Care",—,—
+3. ORDERS & CANCELLATIONS,Order under review,"""I got a possible cancellation email""","Hi [Name],
+
+This is [Agent] from [Brand], I hope you're having a lovely day.
+
+Your order [Order] is going through a standard security check, which protects you and your payment. You'll hear from us within 24 business hours. No action is needed from you right now.
+
+If you need anything else, just reply to this email and I'll help you myself.
+
+Have a wonderful day,
+[Agent]
+[Brand] Customer Care",—,—
+3. ORDERS & CANCELLATIONS,Cancellation done,"Not shipped, cancelled","Hi [Name],
+
+This is [Agent] from [Brand], I hope you're having a lovely day.
+
+I've cancelled your order [Order]. Your refund of [Amount] has been sent to your original payment method and will appear within 10 business days, depending on your bank.
+
+If you need anything else, just reply to this email and I'll help you myself.
+
+Have a wonderful day,
+[Agent]
+[Brand] Customer Care",—,—
+3. ORDERS & CANCELLATIONS,Cancellation: checking,Order is being packed,"Hi [Name],
+
+This is [Agent] from [Brand], I hope you're having a lovely day.
+
+I've asked our warehouse team to stop your order [Order]. It was already being prepared, so I'll confirm by [Date] whether we managed to cancel it.
+
+If you need anything else, just reply to this email and I'll help you myself.
+
+Have a wonderful day,
+[Agent]
+[Brand] Customer Care",—,—
+3. ORDERS & CANCELLATIONS,Can't cancel: already shipped,Shipped,"Hi [Name],
+
+This is [Agent] from [Brand], I hope you're having a lovely day.
+
+I'm sorry, your order [Order] has already left our warehouse, so I can't cancel it anymore. The quickest way to get your money back is to accept the delivery and return it from your account. [Return line]
+
+If you need anything else, just reply to this email and I'll help you myself.
+
+Have a wonderful day,
+[Agent]
+[Brand] Customer Care","Aglaia: ""Returns are free: just book a FedEx pickup.""","Kairos: ""Print your label and drop it at UPS/FedEx (return fee: $15 US / €20 rest of world)."""
+3. ORDERS & CANCELLATIONS,Out of stock cancellation,Brand couldn't confirm stock,"Hi [Name],
+
+This is [Agent] from [Brand], I hope you're having a lovely day.
+
+I'm so sorry: the item you ordered, [Item], is no longer available, so we had to cancel your order. Your refund has been sent automatically and will appear within 10 business days. [Brand line]
+
+If you need anything else, just reply to this email and I'll help you myself.
+
+Have a wonderful day,
+[Agent]
+[Brand] Customer Care","Aglaia: ""Here's a 10% code for your next order: [Code].""","Kairos: ""Good news: other sellers have this pair, here are the links: [Links]."""
+3. ORDERS & CANCELLATIONS,Address changed,Before shipping,"Hi [Name],
+
+This is [Agent] from [Brand], I hope you're having a lovely day.
+
+Done! I've updated the delivery address of order [Order] to:
+[Address]
+Everything else stays the same.
+
+If you need anything else, just reply to this email and I'll help you myself.
+
+Have a wonderful day,
+[Agent]
+[Brand] Customer Care",—,—
+3. ORDERS & CANCELLATIONS,Address change: not possible,Shipped / other country,"Hi [Name],
+
+This is [Agent] from [Brand], I hope you're having a lovely day.
+
+I'm sorry, I can't change the address of order [Order] because [it has already shipped / it's in a different country]. [Option line]
+
+If you need anything else, just reply to this email and I'll help you myself.
+
+Have a wonderful day,
+[Agent]
+[Brand] Customer Care",—,"Option lines: ""I've asked the courier to redirect it, I'll confirm by [Date] (not guaranteed)."" or ""I can cancel it so you can order again with the right address."""
+3. ORDERS & CANCELLATIONS,Order in 2 parcels,Customer got only part of the order,"Hi [Name],
+
+This is [Agent] from [Brand], I hope you're having a lovely day.
+
+Your order [Order] was sent in two parcels, so the rest is still on its way. Here's the tracking for the second one: [Tracking link].
+
+If you need anything else, just reply to this email and I'll help you myself.
+
+Have a wonderful day,
+[Agent]
+[Brand] Customer Care",—,—
+3. ORDERS & CANCELLATIONS,No shipping upgrade,Wants express after ordering,"Hi [Name],
+
+This is [Agent] from [Brand], I hope you're having a lovely day.
+
+I'm sorry, the shipping method can't be changed once an order is placed. Your order will arrive by [Date], and you can follow it here: [Tracking link].
+
+If you need anything else, just reply to this email and I'll help you myself.
+
+Have a wonderful day,
+[Agent]
+[Brand] Customer Care",—,—
+4. ON THE WAY,Tracking info,"""Where's my order?""","Hi [Name],
+
+This is [Agent] from [Brand], I hope you're having a lovely day.
+
+Your order [Order] is on its way with [FedEx/UPS]. Right now it's [status in simple words]. You can follow it here: [Tracking link]. It should arrive by [Date].
+
+If you need anything else, just reply to this email and I'll help you myself.
+
+Have a wonderful day,
+[Agent]
+[Brand] Customer Care",—,—
+4. ON THE WAY,No movement: reassure,1–4 business days without updates,"Hi [Name],
+
+This is [Agent] from [Brand], I hope you're having a lovely day.
+
+I've checked your parcel, and it's moving between couriers, which sometimes means the tracking doesn't update for a few days. This is normal. I'll keep an eye on it, and if nothing changes by [Date], I'll ask the courier directly.
+
+If you need anything else, just reply to this email and I'll help you myself.
+
+Have a wonderful day,
+[Agent]
+[Brand] Customer Care",—,—
+4. ON THE WAY,Customs documents,Customs asks for ID/tax number,"Hi [Name],
+
+This is [Agent] from [Brand], I hope you're having a lovely day.
+
+Customs in [Country] need [document] to release your parcel. For privacy reasons, only you can send it, directly to [Courier] here: [Link]. Once they have it, your parcel will continue its journey.
+
+If you need anything else, just reply to this email and I'll help you myself.
+
+Have a wonderful day,
+[Agent]
+[Brand] Customer Care",—,—
+4. ON THE WAY,Duties charge: DDP,Asked to pay but duties were included,"Hi [Name],
+
+This is [Agent] from [Brand], I hope you're having a lovely day.
+
+Thank you for letting me know. You shouldn't pay anything at delivery: duties and taxes were already included in your order. Could you send me a photo of the payment request? I'll ask the courier to remove it.
+
+If you need anything else, just reply to this email and I'll help you myself.
+
+Have a wonderful day,
+[Agent]
+[Brand] Customer Care",Aglaia always. Kairos US orders.,—
+4. ON THE WAY,Duties: DDU explained,Kairos outside US,"Hi [Name],
+
+This is [Agent] from [Brand], I hope you're having a lovely day.
+
+For orders outside the US, duties and taxes are paid to the courier at delivery. This was shown at checkout. The amount is set by customs in [Country], so we can't change it. If you'd rather not pay, the parcel will go back to us and we'll refund your order minus the original shipping once it arrives.
+
+If you need anything else, just reply to this email and I'll help you myself.
+
+Have a wonderful day,
+[Agent]
+[Brand] Customer Care",—,Kairos only.
+4. ON THE WAY,Return to origin started,Parcel going back to the warehouse,"Hi [Name],
+
+This is [Agent] from [Brand], I hope you're having a lovely day.
+
+Your parcel is on its way back to our warehouse because [reason]. As soon as it arrives, we'll refund [Amount] to your original payment method. This can take up to 3 weeks, and I'll update you as soon as it's back.
+
+If you need anything else, just reply to this email and I'll help you myself.
+
+Have a wonderful day,
+[Agent]
+[Brand] Customer Care","Aglaia: full refund, shipping included.",Kairos: minus original shipping.
+5. LOST & MISSING,Lost: first contact (POD),"Shows delivered, customer doesn't have it","Hi [Name],
+
+This is [Agent] from [Brand], I hope you're having a lovely day.
+
+I'm so sorry you haven't received your parcel. The courier shared this proof of delivery (attached). Do you recognise the place in the photo? In the meantime, could you check with neighbours, your building's reception and anyone in your household? Parcels often turn up there.
+
+If you need anything else, just reply to this email and I'll help you myself.
+
+Have a wonderful day,
+[Agent]
+[Brand] Customer Care",—,—
+5. LOST & MISSING,Lost: POD recognised,Customer recognises the location,"Hi [Name],
+
+This is [Agent] from [Brand], I hope you're having a lovely day.
+
+Thank you for checking. As the courier delivered to your address, as shown in the proof of delivery, we can't open an investigation for this order. I know this is really frustrating. If you think it was stolen, I'd recommend reporting it to your local police.
+
+If you need anything else, just reply to this email and I'll help you myself.
+
+Have a wonderful day,
+[Agent]
+[Brand] Customer Care",—,—
+5. LOST & MISSING,Lost: investigation started,DS investigation opened,"Hi [Name],
+
+This is [Agent] from [Brand], I hope you're having a lovely day.
+
+I've opened an investigation with the courier for order [Order]. This usually takes up to 5 business days. You don't need to do anything right now, and I'll update you as soon as I hear back, by [Date] at the latest.
+
+If you need anything else, just reply to this email and I'll help you myself.
+
+Have a wonderful day,
+[Agent]
+[Brand] Customer Care",—,—
+5. LOST & MISSING,Lost: refund approved,Positive outcome,"Hi [Name],
+
+This is [Agent] from [Brand], I hope you're having a lovely day.
+
+Good news: the investigation is complete, and I've requested your full refund of [Amount]. You'll see it within 10 business days, depending on your bank. Thank you so much for your patience.
+
+If you need anything else, just reply to this email and I'll help you myself.
+
+Have a wonderful day,
+[Agent]
+[Brand] Customer Care",—,—
+5. LOST & MISSING,Lost: investigation denied,Negative outcome,"Hi [Name],
+
+This is [Agent] from [Brand], I hope you're having a lovely day.
+
+The courier has finished the investigation and confirmed your parcel was delivered to your address, with proof of delivery (attached). This means we can't refund this order. I'm truly sorry this isn't the answer you hoped for.
+
+If you need anything else, just reply to this email and I'll help you myself.
+
+Have a wonderful day,
+[Agent]
+[Brand] Customer Care",—,—
+5. LOST & MISSING,Missing item / empty box: photos,First contact,"Hi [Name],
+
+This is [Agent] from [Brand], I hope you're having a lovely day.
+
+I'm so sorry about this. So I can look into it right away, could you please send me photos of:
+- the outside of the box (all sides)
+- the shipping label
+- the inside of the box, as you received it
+As soon as I have them, I'll tell you the next steps.
+
+If you need anything else, just reply to this email and I'll help you myself.
+
+Have a wonderful day,
+[Agent]
+[Brand] Customer Care",—,—
+5. LOST & MISSING,Chargeback open,Customer already disputed with their bank,"Hi [Name],
+
+This is [Agent] from [Brand], I hope you're having a lovely day.
+
+I can see you've opened a dispute with your bank for this order. While it's open, your bank is handling the case, so we can't issue a refund ourselves. Your bank will update you on the outcome.
+
+If you need anything else, just reply to this email and I'll help you myself.
+
+Have a wonderful day,
+[Agent]
+[Brand] Customer Care",—,—
+6. IT ARRIVED,Wrong item: photos,First contact,"Hi [Name],
+
+This is [Agent] from [Brand], I hope you're having a lovely day.
+
+I'm so sorry your order wasn't right. So I can fix this as quickly as possible, could you send me photos of [Brand list]?
+
+If you need anything else, just reply to this email and I'll help you myself.
+
+Have a wonderful day,
+[Agent]
+[Brand] Customer Care","Aglaia: the item, its tag and the box.","Kairos: the packing slip, the box label, the box, the size label inside the shoe, both soles."
+6. IT ARRIVED,Wrong item: options,After photos,"Hi [Name],
+
+This is [Agent] from [Brand], I hope you're having a lovely day.
+
+Thank you for the photos, and I'm so sorry about this. Here's what I can do for you:
+- [Option 1]
+- [Option 2]
+Just let me know which you prefer.
+
+If you need anything else, just reply to this email and I'll help you myself.
+
+Have a wonderful day,
+[Agent]
+[Brand] Customer Care","Aglaia: return for a full refund + free return + 10% code, OR keep it with a 10% refund.","Kairos: return for a full refund with no return fee, OR keep it with a 10% refund."
+6. IT ARRIVED,Damaged: options,After photos,"Hi [Name],
+
+This is [Agent] from [Brand], I hope you're having a lovely day.
+
+Thank you for the photos, and I'm so sorry it arrived like this. Here's what I can do for you:
+- Return it for a full refund
+- Keep it with a [%] refund
+
+If you need anything else, just reply to this email and I'll help you myself.
+
+Have a wonderful day,
+[Agent]
+[Brand] Customer Care",Aglaia: up to 10%.,"Kairos: up to 10%, no return fee."
+6. IT ARRIVED,Missing accessories,"Dust bag, box, extra laces…","Hi [Name],
+
+This is [Agent] from [Brand], I hope you're having a lovely day.
+
+I'm sorry, the [accessory] should have been included. I've checked with our team, and here's what I can do: [option].
+
+If you need anything else, just reply to this email and I'll help you myself.
+
+Have a wonderful day,
+[Agent]
+[Brand] Customer Care","Aglaia: with Senior approval, 5–10% refund to keep it. Or a full return.",Kairos: only if listed on the product page: 5% or full return.
+6. IT ARRIVED,Authenticity concern,"""I think it's fake""","Hi [Name],
+
+This is [Agent] from [Brand], I hope you're having a lovely day.
+
+Thank you for telling me, and I understand your worry. Every item we sell is 100% authentic, and I'd like our team to check yours too. Could you send me photos of [list]? You're also welcome to return it for a full refund while we check.
+
+If you need anything else, just reply to this email and I'll help you myself.
+
+Have a wonderful day,
+[Agent]
+[Brand] Customer Care","Aglaia: logo, labels, serial tag.","Kairos: box, labels, insole, size tag."
+6. IT ARRIVED,Quality complaint: photos,Faulty after use,"Hi [Name],
+
+This is [Agent] from [Brand], I hope you're having a lovely day.
+
+I'm sorry to hear this. So our team can review it, could you send me clear photos of the problem and the label inside? I'll come back to you by [Date] with the next steps.
+
+If you need anything else, just reply to this email and I'll help you myself.
+
+Have a wonderful day,
+[Agent]
+[Brand] Customer Care",—,—
+6. IT ARRIVED,Wear and tear,Senior decided: normal use,"Hi [Name],
+
+This is [Agent] from [Brand], I hope you're having a lovely day.
+
+Thank you for your patience while our team reviewed your photos. They've confirmed this is wear and tear from normal use, rather than a quality problem, so we can't offer a refund or repair on this occasion. I know this isn't what you hoped to hear. [Optional: the designer's boutique may offer repairs.]
+
+If you need anything else, just reply to this email and I'll help you myself.
+
+Have a wonderful day,
+[Agent]
+[Brand] Customer Care",—,—
+7. RETURNS & REFUNDS,How to return,"""How do I return?""","Hi [Name],
+
+This is [Agent] from [Brand], I hope you're having a lovely day.
+
+Returning is easy:
+1. Go to your account → Orders → Return
+2. [Brand step]
+3. Once it arrives, our warehouse checks it within 3 business days, and your refund follows within 10 business days.
+
+If you need anything else, just reply to this email and I'll help you myself.
+
+Have a wonderful day,
+[Agent]
+[Brand] Customer Care","Aglaia: ""Book your free FedEx pickup.""","Kairos: ""Print your label and drop it at UPS (US) or FedEx. Return fee: $15 US / €20 rest of world."""
+7. RETURNS & REFUNDS,Late return: accepted,Inside the extra days,"Hi [Name],
+
+This is [Agent] from [Brand], I hope you're having a lovely day.
+
+Your return window has closed, but I'm happy to make an exception this time. I've opened the return for you: [Return steps].
+
+If you need anything else, just reply to this email and I'll help you myself.
+
+Have a wonderful day,
+[Agent]
+[Brand] Customer Care",Aglaia: up to 30 days from delivery.,"Kairos: window + 7 days, after checking photos (unworn, original box)."
+7. RETURNS & REFUNDS,Late return: photos first,"Kairos, before accepting","Hi [Name],
+
+This is [Agent] from [Brand], I hope you're having a lovely day.
+
+I'd love to help with this. Could you send me photos of the pair (soles included) and the box? If they're unworn and in their original box, I can open the return for you.
+
+If you need anything else, just reply to this email and I'll help you myself.
+
+Have a wonderful day,
+[Agent]
+[Brand] Customer Care",—,Kairos only.
+7. RETURNS & REFUNDS,Return not possible: too late,Outside all limits,"Hi [Name],
+
+This is [Agent] from [Brand], I hope you're having a lovely day.
+
+I'm sorry, but your order was delivered on [Date], which is outside our return period, so I can't open a return this time. [Kairos line]
+
+If you need anything else, just reply to this email and I'll help you myself.
+
+Have a wonderful day,
+[Agent]
+[Brand] Customer Care",—,"Kairos: ""You could consider selling it on Kairos: [Sellers link]."""
+7. RETURNS & REFUNDS,Final sale,Item marked final sale,"Hi [Name],
+
+This is [Agent] from [Brand], I hope you're having a lovely day.
+
+Your [Item] was a final sale item, which means it can't be returned. If it's damaged or not what you ordered, please tell me and I'll help right away.
+
+If you need anything else, just reply to this email and I'll help you myself.
+
+Have a wonderful day,
+[Agent]
+[Brand] Customer Care",—,—
+7. RETURNS & REFUNDS,No exchange,"""Can I swap the size?""","Hi [Name],
+
+This is [Agent] from [Brand], I hope you're having a lovely day.
+
+We don't do direct exchanges, but the quickest way is to return this one from your account and place a new order for the size you want. That way you don't have to wait for the return.
+
+If you need anything else, just reply to this email and I'll help you myself.
+
+Have a wonderful day,
+[Agent]
+[Brand] Customer Care",—,"Kairos: ""Each size is a different seller, so a new order is the only way."""
+7. RETURNS & REFUNDS,"Return received, checking",At the warehouse,"Hi [Name],
+
+This is [Agent] from [Brand], I hope you're having a lovely day.
+
+Your return has arrived at our warehouse. The team checks every return within 3 business days, and then your refund will be on its way. I'll keep an eye on it for you.
+
+If you need anything else, just reply to this email and I'll help you myself.
+
+Have a wonderful day,
+[Agent]
+[Brand] Customer Care",—,—
+7. RETURNS & REFUNDS,Refund issued (proof),"""Where's my refund?""","Hi [Name],
+
+This is [Agent] from [Brand], I hope you're having a lovely day.
+
+Your refund of [Amount] was sent on [Date] to your original payment method. I've attached the proof. Depending on your bank, it can take up to 10 business days to appear.
+
+If you need anything else, just reply to this email and I'll help you myself.
+
+Have a wonderful day,
+[Agent]
+[Brand] Customer Care",—,—
+7. RETURNS & REFUNDS,Refund: check with bank,More than 10 business days ago,"Hi [Name],
+
+This is [Agent] from [Brand], I hope you're having a lovely day.
+
+Your refund of [Amount] was sent on [Date] (proof attached). Since it's been more than 10 business days, your bank will be able to tell you exactly where it is. Please share the proof with them.
+
+If you need anything else, just reply to this email and I'll help you myself.
+
+Have a wonderful day,
+[Agent]
+[Brand] Customer Care",—,—
+7. RETURNS & REFUNDS,Return refused (contested),Warehouse rejected it,"Hi [Name],
+
+This is [Agent] from [Brand], I hope you're having a lovely day.
+
+Our warehouse checked your return and couldn't accept it because [reason]. I've attached their photos. We can send the item back to you free of charge. Just confirm your address.
+
+If you need anything else, just reply to this email and I'll help you myself.
+
+Have a wonderful day,
+[Agent]
+[Brand] Customer Care",—,—
+7. RETURNS & REFUNDS,Lost return: receipt,"""I sent it back""","Hi [Name],
+
+This is [Agent] from [Brand], I hope you're having a lovely day.
+
+I'm sorry your return hasn't reached us yet. Could you send me the drop-off or pickup receipt? With it, I can ask the courier to find your parcel.
+
+If you need anything else, just reply to this email and I'll help you myself.
+
+Have a wonderful day,
+[Agent]
+[Brand] Customer Care",—,—
+8. ACCOUNT & FRAUD,Victim of fraud,"""Someone used my card""","Hi [Name],
+
+This is [Agent] from [Brand], I hope you're having a lovely day.
+
+I'm so sorry this happened, and thank you for telling us. We're taking it seriously. So I can find the order, please reply with:
+1. The name on the card
+2. The first 4 and last 4 digits of the card (nothing else, for your safety)
+3. The amount and currency
+4. The date of the charge
+I'd also recommend contacting your bank.
+
+If you need anything else, just reply to this email and I'll help you myself.
+
+Have a wonderful day,
+[Agent]
+[Brand] Customer Care",—,PayPal: ask for the PayPal email instead of the card digits.
+8. ACCOUNT & FRAUD,Secure your account,Hacked account alert,"Hi [Name],
+
+This is [Agent] from [Brand], I hope you're having a lovely day.
+
+To keep your account safe, we've sent you an email to reset your password. When you have a moment, please follow the steps in it. If you don't see it, check your spam folder.
+
+If you need anything else, just reply to this email and I'll help you myself.
+
+Have a wonderful day,
+[Agent]
+[Brand] Customer Care",—,—
+8. ACCOUNT & FRAUD,Blocked account: checking,Payment keeps failing,"Hi [Name],
+
+This is [Agent] from [Brand], I hope you're having a lovely day.
+
+I've asked our security team to check your account so you can order again. They'll reply within 24 business hours, and I'll let you know as soon as it's sorted.
+
+If you need anything else, just reply to this email and I'll help you myself.
+
+Have a wonderful day,
+[Agent]
+[Brand] Customer Care",—,—
+9. TRICKY MOMENTS,Escalation: Senior will contact,Escalation accepted,"Hi [Name],
+
+This is [Agent] from [Brand], I hope you're having a lovely day.
+
+I completely understand your frustration, and I want to make sure this is reviewed properly. I've passed your case to my Senior, [Senior], who will contact you within 24 business hours. Here's a summary of what we've agreed so far: [summary].
+
+If you need anything else, just reply to this email and I'll help you myself.
+
+Have a wonderful day,
+[Agent]
+[Brand] Customer Care",—,—
+9. TRICKY MOMENTS,After a call,Follow-up email,"Hi [Name],
+
+This is [Agent] from [Brand], it was lovely speaking with you today.
+
+As agreed on the phone: [solution]. Next steps: [next steps].
+
+If you need anything else, just reply to this email and I'll help you myself.
+
+Have a wonderful day,
+[Agent]
+[Brand] Customer Care",—,—
+9. TRICKY MOMENTS,Call ended (abusive),After ending a call,"Hi [Name],
+
+This is [Agent] from [Brand], I hope you're having a lovely day.
+
+I'm sorry our call ended the way it did. I still want to help you with order [Order], so let's continue here by email. [Next step].
+
+If you need anything else, just reply to this email and I'll help you myself.
+
+Have a wonderful day,
+[Agent]
+[Brand] Customer Care",—,—

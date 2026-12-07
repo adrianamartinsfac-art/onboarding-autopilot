@@ -1,0 +1,12 @@
+bot/SECRETS.env
+bot/.venv/
+bot/logs/
+**/.ipynb_checkpoints/
+__pycache__/
+bot/data/
+bot/google_client.json
+bot/google_token.json
+bot/google_client_tv.json
+CLOUDFLARE.env
+bot/client_secret_*.json
+site/nimbo-site.zip

@@ -1,0 +1,488 @@
+{
+ "session": 9,
+ "day": 3,
+ "title": "Refunds",
+ "subtitle": "Where's my refund? + how to request one",
+ "slides": [
+  {
+   "type": "title"
+  },
+  {
+   "type": "bullets",
+   "title": "Agenda",
+   "bullets": [
+    {
+     "text": "1 · Where's my refund?"
+    },
+    {
+     "text": "2 · Activity: follow your trainer"
+    },
+    {
+     "text": "3 · How to request a refund"
+    },
+    {
+     "text": "4 · Activity: your first refund ticket"
+    },
+    {
+     "text": "5 · Q&A"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "By the end of this session you can…",
+   "bullets": [
+    {
+     "text": "Name what triggers a refund: returns, cancellations and manual refunds"
+    },
+    {
+     "text": "Check where a refund is and answer \"where's my money?\" with proof",
+     "src": [
+      "P7.1",
+      "P7.2"
+     ]
+    },
+    {
+     "text": "Explain what is and isn't refunded, for Aglaia and for Kairos"
+    },
+    {
+     "text": "Request a manual refund with the right reason",
+     "src": [
+      "P8.3"
+     ]
+    }
+   ],
+   "notes": "Tell them: refunds and return status are some of the most common questions they'll get. By the end of today they should be able to answer them alone."
+  },
+  {
+   "type": "section",
+   "number": "1",
+   "title": "Where's my refund?"
+  },
+  {
+   "type": "two_col",
+   "title": "Assess and reflect: what triggers a refund?",
+   "left_head": "What happened",
+   "right_head": "What the customer asks",
+   "rows": [
+    {
+     "left": "Return accepted by the warehouse",
+     "right": "\"I sent it back. Where's my money?\"",
+     "src": [
+      "GL:Where is my refund?",
+      "OV:Refund timing"
+     ]
+    },
+    {
+     "left": "Order cancelled before it shipped",
+     "right": "\"You cancelled it, so where's my refund?\"",
+     "src": [
+      "P3.1"
+     ]
+    },
+    {
+     "left": "Payment check failed, order cancelled",
+     "right": "\"My order was cancelled after I paid\"",
+     "src": [
+      "P9.1"
+     ]
+    },
+    {
+     "left": "Promo code honoured",
+     "right": "\"I forgot to add my code!\"",
+     "src": [
+      "GL:Forgot the promo code"
+     ]
+    },
+    {
+     "left": "Price match (Aglaia only)",
+     "right": "\"It's cheaper now\"",
+     "src": [
+      "GL:Price match"
+     ]
+    },
+    {
+     "left": "Goodwill: wrong, damaged or used item kept",
+     "right": "\"Can I keep it with a discount?\"",
+     "src": [
+      "GL:Wrong item",
+      "GL:Damaged on arrival"
+     ]
+    }
+   ],
+   "notes": "Ask the room first: which situations end with money going back to the customer? Reveal the table after."
+  },
+  {
+   "type": "bullets",
+   "title": "Refunds FAQ",
+   "bullets": [
+    {
+     "text": "\"I returned it. When do I get my money?\" The warehouse checks a return within 3 business days of arrival. Then up to 10 business days to see the money, depending on the bank.",
+     "src": [
+      "OV:Refund timing"
+     ]
+    },
+    {
+     "text": "\"My order was cancelled. When?\" Not shipped: we cancel it in Shopify and the refund is automatic.",
+     "src": [
+      "P3.1"
+     ]
+    },
+    {
+     "text": "\"The payment check cancelled my order.\" It can't be brought back. The refund is automatic (up to 10 business days). They check with their bank, then order again.",
+     "src": [
+      "P9.1"
+     ]
+    },
+    {
+     "text": "\"Can you refund a different card?\" No: refunds always go to the original payment method. Card expired or cancelled → their bank passes it to the new card. (Marketplace orders: the marketplace handles it.)",
+     "src": [
+      "GL:Refund to another card"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "two_col",
+   "title": "What is refunded?",
+   "left_head": "AGLAIA",
+   "right_head": "KAIROS",
+   "rows": [
+    {
+     "left": "The items + duties & taxes",
+     "right": "The items, minus the return fee: $15 (US) / €20 (rest of world)",
+     "src": [
+      "OV:What is refunded",
+      "OV:Return costs"
+     ]
+    },
+    {
+     "left": "Original shipping: not refunded (unless wrong, damaged or faulty)",
+     "right": "Original shipping and duties paid to the courier: not refunded (unless wrong, damaged or faulty)",
+     "src": [
+      "OV:What is refunded"
+     ]
+    },
+    {
+     "left": "Returns are free",
+     "right": "Return fee taken from the refund",
+     "src": [
+      "OV:Return costs"
+     ]
+    },
+    {
+     "left": "RTO (parcel sent back before delivery): full refund, shipping included",
+     "right": "RTO: refund minus original shipping, once it's back",
+     "src": [
+      "OV:What is refunded",
+      "P3.5"
+     ]
+    }
+   ],
+   "notes": "This slide answers most 'refund lower than expected' questions. Keep it bookmarked."
+  },
+  {
+   "type": "steps",
+   "title": "The refund lifecycle",
+   "steps": [
+    {
+     "head": "Triggered",
+     "text": "Return accepted, order cancelled, or a manual refund asked for",
+     "src": [
+      "P7.1"
+     ]
+    },
+    {
+     "head": "Processed",
+     "text": "Always to the original payment method. We can't change it.",
+     "src": [
+      "P7.5"
+     ]
+    },
+    {
+     "head": "Credited",
+     "text": "Up to 10 business days to appear, depending on the bank",
+     "src": [
+      "P7.2"
+     ]
+    },
+    {
+     "head": "Still nothing?",
+     "text": "More than 10 business days → the customer asks their bank, with our proof",
+     "src": [
+      "P7.3"
+     ]
+    }
+   ],
+   "notes": "Did you know? Refunds always go back to the original payment method. That's why we can never 'send it somewhere else'."
+  },
+  {
+   "type": "steps",
+   "title": "How can I help? Refund status, step by step (P7)",
+   "steps": [
+    {
+     "head": "1 · Find it",
+     "text": "Shopify + the returns tool (Aglaia returns portal / Loop): return accepted? Order really cancelled? Manual refund already asked for?",
+     "src": [
+      "P7.1"
+     ]
+    },
+    {
+     "head": "2 · Refunded?",
+     "text": "Yes → share the proof (Shopify screenshot). Template: 'Refund issued (proof)'",
+     "src": [
+      "P7.2",
+      "TP:Refund issued (proof)"
+     ]
+    },
+    {
+     "head": "3 · Over 10 business days?",
+     "text": "The customer asks their bank. Give them the proof. No escalation needed. Template: 'Refund: check with bank'",
+     "src": [
+      "P7.3",
+      "TP:Refund: check with bank"
+     ]
+    },
+    {
+     "head": "4 · Not yet?",
+     "text": "Find out why (still travelling? not accepted?) and give the next step + a date",
+     "src": [
+      "P7.4"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "two_col",
+   "title": "\"I didn't get the full amount\": check line by line",
+   "left_head": "AGLAIA",
+   "right_head": "KAIROS",
+   "rows": [
+    {
+     "left": "Original shipping isn't refunded",
+     "right": "Return fee",
+     "src": [
+      "GL:Refund lower than expected"
+     ]
+    },
+    {
+     "left": "Partial return",
+     "right": "Original shipping",
+     "src": [
+      "GL:Refund lower than expected"
+     ]
+    },
+    {
+     "left": "Promo code discount",
+     "right": "Duties paid to the courier · partial return",
+     "src": [
+      "GL:Refund lower than expected"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "activity",
+   "title": "Spot the steps",
+   "bullets": [
+    {
+     "text": "Your trainer plays a customer asking about a refund. One of you is the agent."
+    },
+    {
+     "text": "The rest of the class answers: was the refund triggered by a return or a cancellation?"
+    },
+    {
+     "text": "What did the agent check while the customer was on hold?"
+    },
+    {
+     "text": "What next step and date did the customer get?"
+    }
+   ],
+   "notes": "Run it twice: once with a refund that's done (proof + 10 business days), once with a return that isn't accepted yet."
+  },
+  {
+   "type": "activity",
+   "title": "Follow your trainer: the refund tools",
+   "bullets": [
+    {
+     "text": "Tour of Shopify: find an order, its refunds and the chargeback flag",
+     "src": [
+      "OV:Shopify"
+     ]
+    },
+    {
+     "text": "Tour of the Aglaia returns portal and Loop: return status and return refunds",
+     "src": [
+      "OV:Aglaia returns portal",
+      "OV:Loop (Kairos)"
+     ]
+    },
+    {
+     "text": "Check you can log in to each tool. Problems → tell your trainer now"
+    },
+    {
+     "text": "Questions in the chat while your trainer shares their screen"
+    }
+   ]
+  },
+  {
+   "type": "section",
+   "number": "3",
+   "title": "How to request a refund"
+  },
+  {
+   "type": "two_col",
+   "title": "Let's hear it from the customers",
+   "left_head": "Customer",
+   "right_head": "What we can do",
+   "rows": [
+    {
+     "left": "Lena (Aglaia): \"I forgot to add my code!\" She ordered yesterday, the code was valid.",
+     "right": "Within 48h → refund the code value. Reason: Promo code",
+     "src": [
+      "GL:Forgot the promo code"
+     ]
+    },
+    {
+     "left": "Marco (Aglaia): \"It's €40 cheaper on your site now.\" He ordered 3 days ago.",
+     "right": "Our price dropped within 7 days → refund the difference, once per customer. Reason: Price match",
+     "src": [
+      "GL:Price match"
+     ]
+    },
+    {
+     "left": "Jo (Kairos): \"Wrong size, but I'll keep them.\"",
+     "right": "Keep → 10% refund. Reason: Wrong item",
+     "src": [
+      "GL:Wrong item"
+     ]
+    }
+   ],
+   "notes": "Fictional customers. Read each one out and let the class guess the answer before you reveal the right column."
+  },
+  {
+   "type": "steps",
+   "title": "Manual refund, step by step (P8)",
+   "steps": [
+    {
+     "head": "1 · Allowed?",
+     "text": "The brand rule allows it and it's within your goodwill limit: up to 10% of the item price. More → Senior",
+     "src": [
+      "P8.1",
+      "OV:Agent goodwill limit"
+     ]
+    },
+    {
+     "head": "2 · Chargeback?",
+     "text": "Check Shopify for a chargeback. Found one → P11: no refund",
+     "src": [
+      "P8.2",
+      "P11.1"
+     ]
+    },
+    {
+     "head": "3 · Refund ticket",
+     "text": "Salesforce → CC (child case) 'Refund', with the reason and the amount or %",
+     "src": [
+      "P8.3"
+     ]
+    },
+    {
+     "head": "4 · Close the loop",
+     "text": "Tell the customer: up to 10 business days to see it. Log the goodwill on the customer",
+     "src": [
+      "P8.4"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Refund reasons in the CC",
+   "bullets": [
+    {
+     "text": "Goodwill · Promo code · Price match · Faulty · Wrong item",
+     "src": [
+      "P8.3"
+     ]
+    },
+    {
+     "text": "Damaged · Missing item · Duties · Lost parcel · Other",
+     "src": [
+      "P8.3"
+     ]
+    },
+    {
+     "text": "Always write the amount or %: the Refunds Team handles every manual refund",
+     "src": [
+      "P8.3",
+      "OV:Refunds Team"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "activity",
+   "title": "Your first refund ticket",
+   "bullets": [
+    {
+     "text": "Your trainer shows how to open a CC (child case) 'Refund' from a customer's case",
+     "src": [
+      "OV:CC (child case)"
+     ]
+    },
+    {
+     "text": "Then you open one each for Lena, Marco and Jo, with the right reason and amount"
+    },
+    {
+     "text": "Check for a chargeback first, every time",
+     "src": [
+      "OV:2"
+     ]
+    },
+    {
+     "text": "Finish with the message to the customer: what happens next and when",
+     "src": [
+      "P8.4"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Golden rules to take home",
+   "bullets": [
+    {
+     "text": "Chargeback check before ANY refund",
+     "src": [
+      "OV:2"
+     ]
+    },
+    {
+     "text": "Refunds go to the original payment method. Always.",
+     "src": [
+      "P7.5"
+     ]
+    },
+    {
+     "text": "Up to 10% of the item price is yours to give. More → Senior",
+     "src": [
+      "OV:Agent goodwill limit"
+     ]
+    },
+    {
+     "text": "Every goodwill is logged on the customer",
+     "src": [
+      "OV:Goodwill"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "section",
+   "number": "5",
+   "title": "Q&A",
+   "subtitle": "Stuck later? Ask Nimbo Buddy in #ask-nimbo"
+  }
+ ]
+}

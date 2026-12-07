@@ -1,0 +1,31 @@
+SCHEDULES,,,,,,
+Schedule,Hours,Days,Notes,,,
+Morning,09:00–18:00,Mon–Fri,1h lunch. Opens the phone and chat lines.,,,
+Day,10:00–19:00,Mon–Fri,1h lunch. Covers the busiest hours.,,,
+Late,11:00–20:00,Mon–Fri,1h lunch. Closes the lines.,,,
+During training,09:00–18:00,Mon–Fri,"Everyone, whatever their schedule. Their own schedule starts after go-live (Day 11).",,,
+,,,,,,
+TOOL ACCESS,,,,,,
+Tool,Who gets it,Granted by,How to request,Request text (copy this),Lead time,What for
+"Google account (email, Calendar, Drive)",Everyone,IT,Jira IT Service Desk → 'New joiner account',"New joiner: [Name], starts [Start date], Customer Care, supervisor [Supervisor]. Please create a Google account. FIRST request: the other tools need this email.",5 business days,"Work email, calendar invites, Google Forms quizzes"
+Laptop + headset,Everyone,IT,Jira IT Service Desk → 'Hardware request',"New joiner: [Name], starts [Start date]. Please prepare 1 laptop + 1 headset, delivered to [office/home address].",10 business days,Working + taking calls
+Slack,Everyone,IT,Jira IT Service Desk → 'Slack access',"New joiner: [Name] ([work email]), starts [Start date]. Please add to Nimbo HQ.",2 business days,Team chat. The trainer adds the channels on Day 1.
+Salesforce,Everyone,IT,Jira IT Service Desk → 'Salesforce licence',"New joiner: [Name] ([work email]), starts [Start date]. Agent licence, group: [Aglaia / Kairos / Both], language: [Language].",3 business days,"Cases, child cases, templates"
+Talkdesk,Everyone (chat/email-only agents log in every day too),IT,Jira IT Service Desk → 'Talkdesk licence',"New joiner: [Name] ([work email]), starts [Start date]. Talkdesk licence, lines: [Aglaia / Kairos / Both], language: [Language].",3 business days,Phone calls
+Notion,Everyone,IT,Jira IT Service Desk → 'Notion access',New joiner: [Name] ([work email]). Please add to the Customer Care knowledge base.,2 business days,"Knowledge base: guidelines, templates, brand trainings"
+Shopify: Aglaia,Aglaia + Both,Aglaia Brand Contact,Brand ticket → 'Shopify staff account',"New joiner: [Name] ([work email]), starts [Start date]. Please create a Shopify staff account for Aglaia, Customer Care permissions.",3 business days,"Orders, tracking, refunds, Circle tags, chargeback flags"
+Shopify: Kairos,Kairos + Both,Kairos Brand Contact,Brand ticket → 'Shopify staff account',"New joiner: [Name] ([work email]), starts [Start date]. Please create a Shopify staff account for Kairos, Customer Care permissions.",3 business days,"Orders, tracking, refunds, chargeback flags"
+Global-e (Aglaia order history),Aglaia + Both,Aglaia Brand Contact,Brand ticket → 'Global-e access',"New joiner: [Name] ([work email]), starts [Start date]. Please give Global-e access (Aglaia order history), Customer Care permissions.",3 business days,"Order history: past orders, payments, duties"
+Aglaia returns portal,Aglaia + Both,Aglaia Brand Contact,Brand ticket → 'Returns portal access',"New joiner: [Name] ([work email]), starts [Start date]. Please give access to the Aglaia returns portal, Customer Care permissions.",3 business days,"Returns: pickups, return status, return refunds"
+Loop (Kairos returns),Kairos + Both,Kairos Brand Contact,Brand ticket → 'Loop access',"New joiner: [Name] ([work email]), starts [Start date]. Please give Loop access (Kairos returns), Customer Care permissions.",3 business days,"Returns: labels, return status, return refunds"
+Aglaia Academy (e-learning),Aglaia + Both,Aglaia Brand Contact,Brand ticket → 'Academy access',New joiner: [Name] ([work email]). Please enrol in the Aglaia brand course before [Day 8 date].,5 business days,"Brand training, Day 8"
+Kairos Academy (e-learning),Kairos + Both,Kairos Brand Contact,Brand ticket → 'Academy access',New joiner: [Name] ([work email]). Please enrol in the Kairos brand course before [Day 9 date].,5 business days,"Brand training, Day 9"
+"Courier portals (FedEx, UPS)",Everyone,—,No request needed: the team uses one shared login. Share it on Day 1.,—,—,Proof of delivery (POD)
+"Brand Slack channels (#aglaia-stylists, #aglaia-store)",Aglaia + Both,Trainer,Add them yourself on Day 8,—,Same day,"Stylist requests, store questions"
+,,,,,,
+RULES,,,,,,
+#,Rule,,,,,
+1,Send every request 10 business days before the start date (Checklist: Before). Google account first.,,,,,
+2,Write the request date and ticket number in the new hire's access list.,,,,,
+3,Not confirmed 1 business day before the start → tag the Customer Care manager.,,,,,
+4,Day 1: test every login with the new hire. Anything broken → report it the same day.,,,,,

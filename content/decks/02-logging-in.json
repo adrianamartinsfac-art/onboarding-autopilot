@@ -1,0 +1,219 @@
+{
+ "session": 2,
+ "day": 1,
+ "title": "Logging in",
+ "subtitle": "Talkdesk + Salesforce, your two daily tools",
+ "slides": [
+  {
+   "type": "title"
+  },
+  {
+   "type": "bullets",
+   "title": "Agenda",
+   "bullets": [
+    {
+     "text": "1 · Your two daily tools"
+    },
+    {
+     "text": "2 · Logging in, live with your trainer"
+    },
+    {
+     "text": "3 · Your Talkdesk statuses"
+    },
+    {
+     "text": "4 · Call basics"
+    },
+    {
+     "text": "5 · Q&A"
+    }
+   ]
+  },
+  {
+   "type": "section",
+   "number": "1",
+   "title": "Your two daily tools"
+  },
+  {
+   "type": "two_col",
+   "title": "Salesforce + Talkdesk",
+   "left_head": "Tool",
+   "right_head": "What for",
+   "rows": [
+    {
+     "left": "Salesforce",
+     "right": "Cases (email, chat, calls), child cases (CC) to other teams, templates",
+     "src": [
+      "OV:Salesforce"
+     ]
+    },
+    {
+     "left": "Talkdesk",
+     "right": "Phone: answer, hold, transfer, call customers. Log every call in Salesforce",
+     "src": [
+      "OV:Talkdesk"
+     ]
+    },
+    {
+     "left": "Who logs in to Talkdesk?",
+     "right": "Everyone, chat and email-only agents too: you log in every day",
+     "src": [
+      "NH:Talkdesk",
+      "CL:32"
+     ]
+    }
+   ],
+   "notes": "Ask: has anyone used these tools before? The Salesforce deep dive is on Day 2."
+  },
+  {
+   "type": "section",
+   "number": "2",
+   "title": "Logging in"
+  },
+  {
+   "type": "activity",
+   "title": "Log in with your trainer",
+   "bullets": [
+    {
+     "text": "Your trainer shares their screen and logs in to Salesforce and Talkdesk, step by step"
+    },
+    {
+     "text": "You follow along on your own laptop"
+    },
+    {
+     "text": "Check every login works. Problems → reported the same day",
+     "src": [
+      "CL:19"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "section",
+   "number": "3",
+   "title": "Your Talkdesk statuses"
+  },
+  {
+   "type": "bullets",
+   "title": "Statuses you'll use",
+   "bullets": [
+    {
+     "text": "Available: ready for calls and cases",
+     "src": [
+      "OV:Talkdesk statuses"
+     ]
+    },
+    {
+     "text": "Break: short breaks during the shift · Lunch: your 1h lunch",
+     "src": [
+      "OV:Talkdesk statuses"
+     ]
+    },
+    {
+     "text": "After-call work (ACW): finishing notes and logging right after a call. Then back to Available",
+     "src": [
+      "OV:Talkdesk statuses",
+      "OV:ACW"
+     ]
+    },
+    {
+     "text": "Training: in a training session or meeting · Offline: end of your shift, or not working",
+     "src": [
+      "OV:Talkdesk statuses"
+     ]
+    },
+    {
+     "text": "You log in to Talkdesk every morning",
+     "src": [
+      "CL:32"
+     ]
+    }
+   ],
+   "notes": "Ask: which status would you use right now, in this session? (Training.) Each status comes back on Day 6."
+  },
+  {
+   "type": "section",
+   "number": "4",
+   "title": "Call basics"
+  },
+  {
+   "type": "steps",
+   "title": "A call, step by step (P15)",
+   "steps": [
+    {
+     "head": "Open",
+     "text": "Brand greeting, ask their name, and use it during the call",
+     "src": [
+      "P15.1"
+     ]
+    },
+    {
+     "head": "Hold",
+     "text": "Ask permission first. Max 2 minutes, then come back and thank them",
+     "src": [
+      "P15.2"
+     ]
+    },
+    {
+     "head": "Transfer",
+     "text": "Explain why. Language teams: ES, FR, DE, IT, PT",
+     "src": [
+      "P15.4"
+     ]
+    },
+    {
+     "head": "Close",
+     "text": "Repeat the solution, get their YES, then explain the next steps",
+     "src": [
+      "P15.3"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Stuck on a live call?",
+   "bullets": [
+    {
+     "text": "Slack #cs_help → workflow 'Live call help': a Senior listens and helps you on Slack",
+     "src": [
+      "P13.4"
+     ]
+    },
+    {
+     "text": "Every call goes in Salesforce, even calls you made yourself",
+     "src": [
+      "OV:4"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "activity",
+   "title": "Your first practice call",
+   "bullets": [
+    {
+     "text": "In pairs: one customer, one agent. Then swap"
+    },
+    {
+     "text": "Use the brand greeting and the customer's name",
+     "src": [
+      "P15.1"
+     ]
+    },
+    {
+     "text": "Put the customer on hold properly, then close with a clear next step",
+     "src": [
+      "P15.2",
+      "P15.3"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "section",
+   "number": "5",
+   "title": "Q&A",
+   "subtitle": "Stuck later? Ask Nimbo Buddy in #ask-nimbo"
+  }
+ ]
+}

@@ -1,0 +1,155 @@
+{
+ "session": "bookmarks",
+ "day": 1,
+ "title": "Bookmarks",
+ "subtitle": "Your whole toolkit, one click away",
+ "slides": [
+  {
+   "type": "title"
+  },
+  {
+   "type": "bullets",
+   "title": "Why bookmarks?",
+   "bullets": [
+    {
+     "text": "You don't need to memorise every rule. You need to know WHERE to find the answer",
+     "src": [
+      "DT:Day 1"
+     ]
+    },
+    {
+     "text": "Today you build your bookmarks bar, together, so every tool is one click away"
+    }
+   ]
+  },
+  {
+   "type": "two_col",
+   "title": "Every day",
+   "left_head": "Bookmark",
+   "right_head": "What for",
+   "rows": [
+    {
+     "left": "Nimbo Guidelines + Templates",
+     "right": "The answer to (almost) everything, and which template to use",
+     "src": [
+      "CL:21",
+      "DT:Day 1"
+     ]
+    },
+    {
+     "left": "Salesforce",
+     "right": "Cases (email, chat, calls), child cases (CC), templates",
+     "src": [
+      "OV:Salesforce"
+     ]
+    },
+    {
+     "left": "Talkdesk",
+     "right": "Phone: answer, hold, transfer, call customers",
+     "src": [
+      "OV:Talkdesk"
+     ]
+    },
+    {
+     "left": "Shopify",
+     "right": "Orders, tracking numbers (AWB), refunds, chargeback flags",
+     "src": [
+      "OV:Shopify"
+     ]
+    },
+    {
+     "left": "Notion",
+     "right": "Knowledge base: the guidelines + brand trainings",
+     "src": [
+      "OV:Notion"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "two_col",
+   "title": "Brand tools + delivery",
+   "left_head": "Bookmark",
+   "right_head": "What for",
+   "rows": [
+    {
+     "left": "Global-e (Aglaia)",
+     "right": "Aglaia order history: past orders, payments and duties",
+     "src": [
+      "OV:Global-e (Aglaia)"
+     ]
+    },
+    {
+     "left": "Aglaia returns portal",
+     "right": "Aglaia returns: pickups, return status and return refunds",
+     "src": [
+      "OV:Aglaia returns portal"
+     ]
+    },
+    {
+     "left": "Loop (Kairos)",
+     "right": "Kairos returns: labels, return status and return refunds",
+     "src": [
+      "OV:Loop (Kairos)"
+     ]
+    },
+    {
+     "left": "FedEx + UPS tracking",
+     "right": "Tracking and proof of delivery (POD). No personal login: the team shares one login, given on Day 1",
+     "src": [
+      "OV:Courier websites",
+      "NH:Courier portals (FedEx, UPS)"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Slack channels",
+   "bullets": [
+    {
+     "text": "Today: your class channel, #cs_all, #cs_news, #cs_help and #ask-nimbo",
+     "src": [
+      "CL:18"
+     ]
+    },
+    {
+     "text": "#ask-nimbo = the AI buddy, ask it anything · #cs_help = the Seniors",
+     "src": [
+      "OV:Slack"
+     ]
+    },
+    {
+     "text": "Aglaia agents: #aglaia-stylists and #aglaia-store are added on Day 8",
+     "src": [
+      "NH:Brand Slack channels (#aglaia-stylists, #aglaia-store)"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "activity",
+   "title": "Build your bookmarks bar",
+   "bullets": [
+    {
+     "text": "Make 3 folders: Every day · Brand tools · Delivery"
+    },
+    {
+     "text": "Add every link from the last two slides to the right folder"
+    },
+    {
+     "text": "Open each one to check your login works. Problems → reported the same day",
+     "src": [
+      "CL:19"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "section",
+   "number": "",
+   "title": "Q&A",
+   "subtitle": "Lost a link later? Ask Nimbo Buddy in #ask-nimbo"
+  }
+ ]
+}

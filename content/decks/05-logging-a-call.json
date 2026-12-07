@@ -1,0 +1,166 @@
+{
+ "session": 5,
+ "day": 2,
+ "title": "Logging a call",
+ "subtitle": "Every call goes in Salesforce",
+ "slides": [
+  {
+   "type": "title"
+  },
+  {
+   "type": "bullets",
+   "title": "Agenda",
+   "bullets": [
+    {
+     "text": "1 · Why we log every call"
+    },
+    {
+     "text": "2 · Existing case or new case?"
+    },
+    {
+     "text": "3 · What goes in a call log"
+    },
+    {
+     "text": "4 · Activity: log it"
+    },
+    {
+     "text": "5 · Q&A"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Why we log every call",
+   "bullets": [
+    {
+     "text": "Every contact goes in Salesforce, even calls you made yourself",
+     "src": [
+      "OV:4",
+      "P16.1"
+     ]
+    },
+    {
+     "text": "Talkdesk handles the call, Salesforce keeps the story: log every call there",
+     "src": [
+      "OV:Talkdesk"
+     ]
+    },
+    {
+     "text": "The next agent picks up from your log: the customer never has to repeat themselves"
+    }
+   ]
+  },
+  {
+   "type": "two_col",
+   "title": "Existing case or new case?",
+   "left_head": "The call is about…",
+   "right_head": "Log it…",
+   "rows": [
+    {
+     "left": "An issue that already has a case",
+     "right": "In that existing case",
+     "src": [
+      "P16.1"
+     ]
+    },
+    {
+     "left": "A new issue",
+     "right": "In a new case",
+     "src": [
+      "P16.1"
+     ]
+    },
+    {
+     "left": "An issue with two open cases",
+     "right": "Answer in the oldest, link and close the new one",
+     "src": [
+      "P16.5"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "What goes in a call log (P16)",
+   "steps": [
+    {
+     "head": "Who",
+     "text": "The customer's name",
+     "src": [
+      "P16.2"
+     ]
+    },
+    {
+     "head": "Asked",
+     "text": "What they asked",
+     "src": [
+      "P16.2"
+     ]
+    },
+    {
+     "head": "Did",
+     "text": "What you did",
+     "src": [
+      "P16.2"
+     ]
+    },
+    {
+     "head": "Next",
+     "text": "The next step",
+     "src": [
+      "P16.2"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Calls you make yourself",
+   "bullets": [
+    {
+     "text": "Outbound call: introduce yourself + the brand, and say the call is recorded",
+     "src": [
+      "P15.5"
+     ]
+    },
+    {
+     "text": "Always log it and send a follow-up email (template 'After a call')",
+     "src": [
+      "P15.5",
+      "TP:After a call"
+     ]
+    },
+    {
+     "text": "Call dropped? Call back once on the number on the account. No answer → email them",
+     "src": [
+      "GL:Call dropped"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "activity",
+   "title": "Log it!",
+   "bullets": [
+    {
+     "text": "Your trainer plays 3 short calls. You log each one in Salesforce: who, asked, did, next"
+    },
+    {
+     "text": "Decide each time: existing case or new case?",
+     "src": [
+      "P16.1"
+     ]
+    },
+    {
+     "text": "Swap with your neighbour: could they pick up the case from your log alone?"
+    }
+   ]
+  },
+  {
+   "type": "section",
+   "number": "5",
+   "title": "Q&A",
+   "subtitle": "Stuck later? Ask Nimbo Buddy in #ask-nimbo"
+  }
+ ]
+}

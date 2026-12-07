@@ -1,0 +1,110 @@
+WHO WE ARE,,
+Topic,Details,
+Nimbo,"E-commerce platform based in Lisbon. We run websites, warehouses and customer care for fashion brands.",
+Our team,Nimbo Customer Care. We help the customers of 2 brands: Aglaia and Kairos.,
+Opening hours,"Phone and chat: Monday to Friday, 9:00–20:00 (Lisbon time). Closed at weekends, like the brands. Emails: answered within 1 business day.",
+Languages,"English for everyone. Language teams for Spanish, French, German, Italian and Portuguese: transfer the call or case to them. Any other language: help in English.",
+,,
+GOLDEN RULES,,
+#,Rule,
+1,Check the customer's identity before you look at their order or account (P1).,
+2,Check for a chargeback before you ask for ANY refund (P11).,
+3,"Never promise what you don't control: delivery dates, restocks, investigation results.",
+4,"Log every contact in Salesforce, even calls you made yourself (P16).",
+5,Always tell the customer the next step and WHEN they'll hear from us. Then keep that promise.,
+6,Not in this file? Don't guess. Ask your trainer (during onboarding) or your Senior in #cs_help.,
+AI buddy,"When the answer is not in this file, the AI buddy answers: ""I couldn't find that in the Nimbo guidelines. Please ask your trainer 💛"" The question is saved, so the trainer can add it to this file.",
+,,
+THE BRANDS,,
+Topic,AGLAIA,KAIROS
+What,"Luxury multi-brand boutique. Designer clothes, bags, shoes and accessories.","Sneaker & streetwear resale marketplace. Rare and sold-out pairs, sold by trusted sellers (consignment). Every pair is authenticated before it ships."
+Where it sells,Paris flagship store + website.,New York store + website + Amazon + TikTok Shop.
+Customers,"Luxury clients, many VIPs. They expect warm, personal, expert service.","Mostly US sneakerheads. They expect fast, efficient, product-expert service."
+Tone of voice,"Warm, elegant, personal. Use their name. Never rushed.","Friendly, confident, quick. Show you know the product. Lead the conversation politely."
+Phone greeting,"""Welcome to Aglaia, my name is ___. How may I help you today?""","""Thanks for calling Kairos, my name is ___. How can I help?"""
+Payment methods,"Visa, Mastercard, Amex, PayPal, Apple Pay.","Visa, Mastercard, Amex, PayPal, Apple Pay. Affirm (pay later) in the US only."
+Ships from,Netherlands warehouse.,New Jersey warehouse (US orders) · Netherlands warehouse (all other orders).
+Courier,"FedEx, worldwide.",UPS inside the US · FedEx for international orders.
+Processing time,2 business days (Mon–Fri). Orders after 18:00 Paris time count from the next business day.,"3 business days (Mon–Fri), because every pair is authenticated. Orders after 18:00 New York time count from the next business day."
+Delivery time (after shipping),EU 1–3 business days · UK & US 2–4 · rest of world 3–7.,US standard 3–5 business days · US express 1–2 · international 4–8.
+Shipping cost,Free over €300. Under €300: €15. Express: €30.,US standard $10 · US express $25 · international $40.
+Ships to,Worldwide. Full country list on the website (Shipping page).,Worldwide. Full country list on the website (Shipping page).
+Duties & taxes,"Always included in the price (DDP), in every country. The customer never pays at the door.","US: sales tax at checkout, no duties. Outside the US: the customer pays duties at delivery (DDU). Shown at checkout."
+Signature on delivery,Always (FedEx). Anyone at the address can sign.,"UPS: only for orders over $500. FedEx: always, anyone at the address can sign."
+Gift wrapping,"Free, with a gift message. Chosen at checkout only, can't be added later.",Not offered.
+First-order discount,10% off the first order when they sign up to the newsletter.,None.
+Return window,14 days from delivery (on the website). Agents can accept up to 30 days. After 30 days → Senior.,"US: 5 days · rest of world: 14 days (on the website). Agents can accept 7 extra days, with photos. Senior: up to 30 days."
+How to return,"Free FedEx pickup, booked by the customer in their account. Online orders can't be returned in store.",Customer prints the label in their account and drops the parcel at UPS (US) or FedEx (rest of world). Online orders can't be returned in store.
+Return costs,Free.,Return fee taken from the refund: $15 (US) / €20 (rest of world).
+What is refunded,"The items + duties & taxes. Original shipping is NOT refunded (unless wrong, damaged or faulty item). Parcel sent back before delivery (RTO) → full refund, shipping included.","The items, minus the return fee. Original shipping and duties paid to the courier are NOT refunded (unless wrong, damaged or faulty item: then no return fee and shipping refunded)."
+Refund timing,"Warehouse checks a return within 3 business days of arrival. Then up to 10 business days to see the money, depending on the bank.",Same.
+Final sale,"Items marked 'Final sale' can't be returned, unless wrong, damaged or faulty.",Same.
+Delay compensation,10% code for the next order.,None. Paid express and it arrived late → refund the express cost.
+Out of stock after ordering,Apologise + 10% code for the next order.,Apologise + suggest the same pair from other sellers. No code.
+Promo codes,Forgot the code or it failed → honour it if they contact us within 48h of ordering.,Same.
+Price match,"Our own price dropped within 7 days of their order → refund the difference, once per customer. Other shops: no.",No price match (prices change with sellers all the time).
+VIP program,"Aglaia Circle. Circle: €5,000 spent in 12 months. Circle Gold: €15,000 in 12 months, with a personal stylist. Invitation by email. Nimbo and Aglaia staff can't join.",None.
+Agent goodwill limit,Up to 10% of the item price. More → Senior.,Same: up to 10% of the item price. More → Senior.
+Store,Paris flagship. Curated selection: not everything online is in store. Click & Collect available. Store team: store@aglaia.example (reply within 24h). Urgent → Slack #aglaia-store.,New York store. Agents can't see in-store orders. Store team: store@kairos.example.
+,,
+WHO DOES WHAT,,
+Team,When to contact them,How
+Customer Care (us),Every customer contact. We own the case from start to end.,—
+Delivery Support (DS),"Anything with a courier: tracking checks, investigations, lost parcels, RTO, customs holds, address redirects.",CC (child case) 'DS' in Salesforce.
+Refunds Team,"Every manual refund (goodwill, price match, promo code, lost parcel…).","CC (child case) 'Refund', with the refund reason."
+Fraud Team,"Blocked accounts, payment checks, victims of fraud, chargebacks, hacked accounts, requests from police.",CC (child case) 'Fraud'. They answer within 24 business hours.
+Brand Contact,"The brand's own team: stock, 'was it shipped?', cancellations in packing, missing accessories, authenticity checks, exceptions.",CC (child case) 'Brand'.
+Tech Support,"Website bugs, login problems, changing a customer's email.",CC (child case) 'Tech'.
+Seniors & Supervisors,"Escalations, exceptions above your limits, live call help, anything you're unsure about.",Slack #cs_help (workflows 'Live call help' and 'Escalation').
+Language teams,"Customers who prefer Spanish, French, German, Italian or Portuguese.","Transfer in Talkdesk, or reassign the case in Salesforce."
+Store teams,"Store stock, in-store purchases.",store@aglaia.example · store@kairos.example
+Aglaia stylists,Circle Gold clients' requests (pre-approved).,Slack #aglaia-stylists
+Kairos Sellers Team,"Questions from sellers (consignment), not buyers.",sellers@kairos.example
+Marketplace Team,Kairos orders from Amazon / TikTok Shop.,Slack workflow 'Marketplace case'.
+,,
+TOOLS,,
+Tool,What for,
+Salesforce,"Cases (email, chat, calls), child cases (CC) to other teams, templates.",
+Talkdesk,"Phone: answer, hold, transfer, call customers. Log every call in Salesforce.",
+Talkdesk statuses,"Available: ready for calls and cases · Break: short breaks during the shift · Lunch: your 1h lunch · After-call work: finishing notes and logging right after a call, then back to Available · Training: in a training session or meeting · Offline: end of your shift, or not working.",
+Shopify,"Orders, tracking numbers (AWB), refunds, chargeback flags, account blocks, Circle tags.",
+Global-e (Aglaia),"Aglaia order history: past orders, payments and duties.",
+Aglaia returns portal,"Aglaia returns: pickups, return status and return refunds.",
+Loop (Kairos),"Kairos returns: labels, return status and return refunds.",
+Courier websites,FedEx and UPS tracking and proof of delivery (POD).,
+Slack,"#ask-nimbo (AI buddy: ask it anything), #cs_help (Seniors), #cs_news, #cs_all, #aglaia-stylists, #aglaia-store.",
+Notion,Knowledge base: these guidelines + brand trainings.,
+Google Workspace,"Work email, Calendar, Drive and Google Forms (quizzes, surveys).",
+Aglaia / Kairos Academy,"The brands' e-learning courses (brand training, Days 8 and 9).",
+,,
+GLOSSARY,,
+Word,Meaning,
+AWB,Air waybill = tracking number. Every order and every return has one. One order can have more than one.,
+Business days,"Monday to Friday, not counting public holidays.",
+Pick-up scan,The courier's first scan = the parcel really left the warehouse. 'Label created' is NOT a pick-up scan.,
+POD,Proof of delivery: where/to whom the courier delivered (signature or photo).,
+Access Point,A UPS shop where the parcel waits if nobody was home. The address is in the tracking.,
+Dark period,"Up to 4 business days with no tracking update while the parcel moves between couriers. Normal, not lost.",
+RTO,"Return to origin: the parcel goes back to the warehouse before reaching the customer (refused, wrong address, unreachable, customs, fraud).",
+DDP / DDU,DDP = duties already paid by us. DDU = the customer pays duties at delivery.,
+Chargeback,"The customer asks their bank to reverse a payment. Once it's open, the bank decides and we can't refund.",
+Pre-authorisation,"A temporary hold on the card to check the money is there. If the order doesn't go through, it's released automatically.",
+Goodwill,"Compensation we choose to give (discount, code, shipping refund). Every goodwill is logged on the customer.",
+Internal ticket,Same as a CC (child case). See CC.,
+Consignment,"Sellers send their pairs to Kairos. Kairos authenticates and sells them, and pays the seller after the sale.",
+Wear and tear,Normal damage from use. Not a quality problem.,
+Final sale,Discounted item that can't be returned.,
+ACW,"After-call work: the Talkdesk status right after a call, while you finish notes and logging. Then go back to Available.",
+CC (child case),"In Salesforce: a case opened from the customer's case to ask another team for help (DS, Refunds, Fraud, Brand, Tech). 'DS ticket', 'Brand ticket', 'Refund ticket'… all mean a CC to that team. The customer's case waits 'On hold' until they answer.",
+DS,"Delivery Support: the team for anything with a courier (P4, P5, P6, RTO).",
+POC / Brand Contact,"Point of contact = the brand's own team (stock, 'was it shipped?', exceptions). At Nimbo we call it the Brand Contact.",
+SLA,Service level agreement: the time a team promises to answer in (e.g. Fraud: 24 business hours).,
+KB,"Knowledge base: our Notion space with the guidelines, templates and brand trainings.",
+Backlog,Your open cases that still need an action or a reply.,
+On hold,Case status while you wait for another team's reply (after a CC). Always with a follow-up date.,
+Pending,Case status while you wait for the customer's reply. No reply? Send the 'Closing in 48h' template.,
+Case statuses,"New: not picked up yet · Open: you're working on it · On hold: waiting for another team's reply · Pending: waiting for the customer's reply · Solved: the customer has their answer. If they reply, the case reopens.",
+AHT,"Average handling time: how long a contact takes on average, from start to after-call work.",
+FCR,"First contact resolution: solving the customer's issue in the first contact, with no follow-up needed.",
+CSAT,Customer satisfaction score: the short survey customers get after a contact.,
+Circle,Aglaia's VIP program (Circle and Circle Gold).,

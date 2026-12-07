@@ -1,0 +1,103 @@
+Template,When,Text (copy this)
+Welcome email,Friday before the start date (Checklist: Before),"Subject: Welcome to Nimbo Customer Care, [Name]! 🎉
+
+Hi [Name],
+
+We're so happy to have you on board!
+
+In a few days you'll join the heart of Nimbo: Customer Care, where we help the customers of Aglaia and Kairos every day. The next two weeks are all about learning, and your trainer is ready for you.
+
+MEET YOUR TRAINER
+[Trainer name], your Onboarding Specialist. [1 line about them + photo]
+
+YOUR FIRST DAY
+- Date: [Start date], 09:00 (Lisbon time)
+- Where: [video link / office address]. Please join 5 minutes early so we start on time.
+- Bring: your laptop and headset (arriving from IT), and your curiosity.
+
+YOUR TRAINING
+- Dates: [Start date] to [Day 10 date]
+- Hours: Monday to Friday, 09:00–18:00, with a 1h lunch
+- Your schedule after training: [Morning / Day / Late]
+- Your supervisor: [Supervisor] · Your buddy: [Buddy]
+
+BEFORE DAY 1
+- Join our Slack: [Slack invite link]
+- Check your new work email: [work email]
+
+Any questions before you start? Just reply to this email.
+
+See you on [Start date]!
+[Trainer name]
+Nimbo Customer Care"
+Day 1 calendar invite,Sent with the welcome email,"Title: 🎉 Day 1: Welcome to Nimbo Customer Care
+When: [Start date], 09:00–18:00 (Lisbon time)
+Where: [video link / office address]
+Description: Welcome, introductions, logins and website tours. Join 5 minutes early. Your trainer: [Trainer name]."
+Training report (to the supervisor),"Day 11, one email per supervisor","Subject: Training report: [Name], class of [Month Year]
+
+Hi [Supervisor],
+
+[Name] finished onboarding on [Day 10 date] and goes live on [Go-live date]. Here's how it went:
+
+SCORES
+- Week 1 quiz: [x%]
+- Tools & processes: [x%]
+- Brands: [x%]
+- Average: [x%] → [Red / Yellow / Green]
+
+ATTENDANCE
+[x] absences · [x] late arrivals
+
+ATTITUDE
+[from the tracker]
+
+RETENTION
+[from the tracker]
+
+STRENGTHS
+- [strength 1]
+- [strength 2]
+
+FOCUS AREAS
+- [area 1]
+- [area 2]
+
+READY TO GO LIVE?
+[Yes / Yes, with buddy support on (topic) / Not yet: (plan)]
+
+FIRST CHECK-IN
+[Go-live + 14 days date]. I'll share the KPIs with you after.
+
+Thanks,
+[Trainer name]"
+Check-in meeting agenda,"Every check-in: go-live + 14 days, 1 month, 2 months, 3 months (30 min)","1. How are you feeling? (5 min)
+2. KPIs vs target: AHT, CSAT, FCR, quality, contacts per day (10 min)
+3. One case that went really well, one that was hard (5 min)
+4. Doubts: anything still unclear? → check the Guidelines together (5 min)
+5. ONE focus until the next check-in + support you need (5 min)
+After: fill in the Follow-ups tab and send the summary email."
+Check-in summary email,"Right after each check-in, to the new hire (supervisor in cc)","Subject: Your [14-day / 1-month / 2-month / 3-month] check-in
+
+Hi [Name],
+
+Thank you for today's chat! Here's our summary:
+
+YOUR KPIs
+- AHT: [x] (target [x])
+- CSAT: [x] (target [x])
+- FCR: [x] (target [x])
+- Quality: [x] (target [x])
+- Contacts per day: [x] (target [x])
+
+WINS 🎉
+[wins]
+
+YOUR FOCUS UNTIL [next check-in date]
+[focus]
+
+SUPPORT WE AGREED
+[support]
+
+Proud of you!
+[Trainer name]"

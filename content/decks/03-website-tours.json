@@ -1,0 +1,169 @@
+{
+ "session": 3,
+ "day": 1,
+ "title": "Website tours",
+ "subtitle": "Aglaia + Kairos: scavenger hunt",
+ "slides": [
+  {
+   "type": "title"
+  },
+  {
+   "type": "bullets",
+   "title": "In this session you will…",
+   "bullets": [
+    {
+     "text": "Explore the Aglaia and Kairos websites like a customer"
+    },
+    {
+     "text": "Find customer information yourself, fast"
+    },
+    {
+     "text": "Learn where answers live, instead of memorising them",
+     "src": [
+      "DT:Day 1"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "two_col",
+   "title": "Meet the brands",
+   "left_head": "AGLAIA",
+   "right_head": "KAIROS",
+   "rows": [
+    {
+     "left": "Luxury multi-brand boutique: designer clothes, bags, shoes and accessories",
+     "right": "Sneaker & streetwear resale marketplace: rare and sold-out pairs from trusted sellers",
+     "src": [
+      "OV:What"
+     ]
+    },
+    {
+     "left": "Paris flagship store + website",
+     "right": "New York store + website + Amazon + TikTok Shop",
+     "src": [
+      "OV:Where it sells"
+     ]
+    },
+    {
+     "left": "Luxury clients, many VIPs: warm, personal, expert service",
+     "right": "Mostly US sneakerheads: fast, efficient, product-expert service",
+     "src": [
+      "OV:Customers"
+     ]
+    },
+    {
+     "left": "Tone: warm, elegant, personal. Never rushed",
+     "right": "Tone: friendly, confident, quick",
+     "src": [
+      "OV:Tone of voice"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "activity",
+   "title": "Explore like an agent",
+   "bullets": [
+    {
+     "text": "On each website: the homepage, the menu, the FAQ, the terms and the shipping page"
+    },
+    {
+     "text": "Ask yourself: who is the customer? What services does the brand offer?"
+    },
+    {
+     "text": "Find one thing that makes the brand unique"
+    }
+   ]
+  },
+  {
+   "type": "activity",
+   "title": "Scavenger hunt (25 minutes)",
+   "bullets": [
+    {
+     "text": "\"Do you offer gift wrapping?\""
+    },
+    {
+     "text": "\"Is there a discount on my first order?\""
+    },
+    {
+     "text": "\"Can I pay with PayPal? Or pay later?\""
+    },
+    {
+     "text": "\"How much is shipping?\""
+    },
+    {
+     "text": "\"How long do I have to return it?\""
+    },
+    {
+     "text": "\"Do you have a VIP program?\""
+    }
+   ],
+   "notes": "Answer for BOTH brands. Then everyone explains where they found it. Answer key on the next two slides."
+  },
+  {
+   "type": "two_col",
+   "title": "Answer key (1/2)",
+   "left_head": "AGLAIA",
+   "right_head": "KAIROS",
+   "rows": [
+    {
+     "left": "Gift wrapping: free, with a gift message, chosen at checkout only",
+     "right": "Gift wrapping: not offered",
+     "src": [
+      "OV:Gift wrapping"
+     ]
+    },
+    {
+     "left": "First order: 10% off when they sign up to the newsletter",
+     "right": "First order: no discount",
+     "src": [
+      "OV:First-order discount"
+     ]
+    },
+    {
+     "left": "Payment: Visa, Mastercard, Amex, PayPal, Apple Pay",
+     "right": "Payment: Visa, Mastercard, Amex, PayPal, Apple Pay. Affirm (pay later) in the US only",
+     "src": [
+      "OV:Payment methods"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "two_col",
+   "title": "Answer key (2/2)",
+   "left_head": "AGLAIA",
+   "right_head": "KAIROS",
+   "rows": [
+    {
+     "left": "Shipping: free over €300. Under €300: €15. Express: €30",
+     "right": "Shipping: US standard $10 · US express $25 · international $40",
+     "src": [
+      "OV:Shipping cost"
+     ]
+    },
+    {
+     "left": "Returns: 14 days from delivery",
+     "right": "Returns: US 5 days · rest of world 14 days",
+     "src": [
+      "OV:Return window"
+     ]
+    },
+    {
+     "left": "VIP: Aglaia Circle (€5,000 in 12 months) and Circle Gold (€15,000, personal stylist)",
+     "right": "VIP: none",
+     "src": [
+      "OV:VIP program"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "section",
+   "number": "",
+   "title": "Q&A",
+   "subtitle": "Can't find something later? Ask Nimbo Buddy in #ask-nimbo"
+  }
+ ]
+}

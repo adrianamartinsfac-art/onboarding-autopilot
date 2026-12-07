@@ -1,0 +1,260 @@
+{
+ "session": 14,
+ "day": 7,
+ "title": "Escalations",
+ "subtitle": "De-escalation first, escalation when the case needs it (P13, P14)",
+ "slides": [
+  {
+   "type": "title"
+  },
+  {
+   "type": "bullets",
+   "title": "Agenda",
+   "bullets": [
+    {
+     "text": "1 · Emotion is not the case"
+    },
+    {
+     "text": "2 · De-escalate first"
+    },
+    {
+     "text": "3 · When and how to escalate"
+    },
+    {
+     "text": "4 · Rude or abusive customers"
+    },
+    {
+     "text": "5 · Activity: would you escalate?"
+    },
+    {
+     "text": "6 · Q&A"
+    }
+   ]
+  },
+  {
+   "type": "section",
+   "number": "1",
+   "title": "Emotion is not the case"
+  },
+  {
+   "type": "two_col",
+   "title": "These are NOT reasons to escalate",
+   "left_head": "The customer…",
+   "right_head": "Instead",
+   "rows": [
+    {
+     "left": "…is angry, or wants a manager",
+     "right": "Not an automatic escalation: understand, and solve it if you can (P13)",
+     "src": [
+      "P13.1",
+      "GL:Wants a manager"
+     ]
+    },
+    {
+     "left": "…threatens a review, social media or a complaint",
+     "right": "A threat doesn't change the process. Stay calm, solve the real issue. Tell your Senior so they know",
+     "src": [
+      "GL:Threatens a review / social / complaint"
+     ]
+    },
+    {
+     "left": "…threatens a chargeback",
+     "right": "Explain it slows everything down, and try to solve it first (P11)",
+     "src": [
+      "GL:Threatens a chargeback"
+     ]
+    }
+   ],
+   "notes": "Daily tip: a customer's emotion is not a reason to escalate. The CASE is."
+  },
+  {
+   "type": "section",
+   "number": "2",
+   "title": "De-escalate first"
+  },
+  {
+   "type": "steps",
+   "title": "The de-escalation path (P13)",
+   "steps": [
+    {
+     "head": "Listen",
+     "text": "Let them explain what happened"
+    },
+    {
+     "head": "Validate",
+     "text": "Show you understand why they're frustrated"
+    },
+    {
+     "head": "Explain",
+     "text": "What happened, in simple words"
+    },
+    {
+     "head": "Offer",
+     "text": "What you CAN do. Say 'here's what I can do', never 'that's our policy'",
+     "src": [
+      "P13.2",
+      "DT:Day 7"
+     ]
+    },
+    {
+     "head": "Next",
+     "text": "Say what happens next",
+     "src": [
+      "P13.2"
+     ]
+    }
+   ],
+   "notes": "P13 step 2: Listen → Validate → Explain → Offer what you CAN do → Say what happens next. The short texts under Listen / Validate / Explain are coaching tips, not extra rules."
+  },
+  {
+   "type": "section",
+   "number": "3",
+   "title": "When and how to escalate"
+  },
+  {
+   "type": "bullets",
+   "title": "Escalate only if…",
+   "bullets": [
+    {
+     "text": "It's outside your role or tools",
+     "src": [
+      "P13.3"
+     ]
+    },
+    {
+     "text": "The process is done and it's still not solved",
+     "src": [
+      "P13.3"
+     ]
+    },
+    {
+     "text": "It needs an exception",
+     "src": [
+      "P13.3"
+     ]
+    },
+    {
+     "text": "The guideline says so",
+     "src": [
+      "P13.3"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "two_col",
+   "title": "How to escalate",
+   "left_head": "Situation",
+   "right_head": "What you do",
+   "rows": [
+    {
+     "left": "On a call",
+     "right": "Slack #cs_help → workflow 'Live call help': a Senior listens and helps you on Slack",
+     "src": [
+      "P13.4"
+     ]
+    },
+    {
+     "left": "No Senior free, or a written case",
+     "right": "Workflow 'Escalation' with all details. Assign the case to that Senior",
+     "src": [
+      "P13.5"
+     ]
+    },
+    {
+     "left": "Tell the customer",
+     "right": "A Senior replies within 24 business hours. Template 'Escalation: Senior will contact'",
+     "src": [
+      "P13.5",
+      "TP:Escalation: Senior will contact"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "section",
+   "number": "4",
+   "title": "Rude or abusive customers"
+  },
+  {
+   "type": "steps",
+   "title": "Rude customer: warn, warn, end (P14)",
+   "steps": [
+    {
+     "head": "Warning 1",
+     "text": "\"I'd like to help you, but please don't speak to me like that.\"",
+     "src": [
+      "P14.1"
+     ]
+    },
+    {
+     "head": "Warning 2",
+     "text": "\"If this continues, I'll need to end the call.\"",
+     "src": [
+      "P14.2"
+     ]
+    },
+    {
+     "head": "End",
+     "text": "\"I'm ending this call now. I'll keep helping you by email.\" Then tell your Senior",
+     "src": [
+      "P14.3"
+     ]
+    },
+    {
+     "head": "Abusive?",
+     "text": "Personal insults or threats: 1 warning, then end the call",
+     "src": [
+      "P14.4"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "After a hard call",
+   "bullets": [
+    {
+     "text": "Continue by email. Template 'Call ended (abusive)'",
+     "src": [
+      "P14.3",
+      "TP:Call ended (abusive)"
+     ]
+    },
+    {
+     "text": "Take a short break. Your Senior is there for you too 💛",
+     "src": [
+      "P14.5"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "activity",
+   "title": "Would you escalate?",
+   "bullets": [
+    {
+     "text": "Your trainer reads 6 short situations. Vote: escalate or not?"
+    },
+    {
+     "text": "If not: what CAN you do? If yes: which workflow?",
+     "src": [
+      "P13.3",
+      "P13.4",
+      "P13.5"
+     ]
+    },
+    {
+     "text": "Then role play one with the de-escalation path: listen, validate, explain, offer, next"
+    }
+   ],
+   "notes": "Mix: angry customer with a normal delay (no), 'I want your manager' (no, P13), refund above your 10% limit (yes: exception), lost parcel after a negative DS outcome and the customer disagrees (yes: Senior), threat of a bad review (no, tell your Senior), live call where you're stuck (Live call help)."
+  },
+  {
+   "type": "section",
+   "number": "6",
+   "title": "Q&A",
+   "subtitle": "Stuck later? Ask Nimbo Buddy in #ask-nimbo"
+  }
+ ]
+}

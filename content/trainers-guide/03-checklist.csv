@@ -1,0 +1,48 @@
+Phase,When,Task,Who,Done,Bot,What the bot does
+1. BEFORE,10 business days before,"Get the new joiner list: name, language, start date, supervisor. Add them to the Trainee tracker.",Trainer,False,🤝 Bot + you,You fill in the /new-hire form in Slack (1 min per hire). The bot adds them to the class Google Sheet and sends you the link.
+1. BEFORE,10 business days before,Confirm each joiner's supervisor and buddy. Not confirmed in 2 business days → tag the Customer Care manager.,Trainer,False,🤖 Bot,Asks the supervisor on Slack to confirm supervisor + buddy (✅ button). No answer in 2 business days → pings the Customer Care manager.
+1. BEFORE,10 business days before,"Request tool access for each joiner: Google account, laptop + headset, Slack, Salesforce, Talkdesk, Notion, Shopify, brand tools (Aglaia: Global-e + returns portal + Academy · Kairos: Loop + Academy) (full list: New hire setup). Courier portals need no request (shared team login). Write the request date.",Trainer,False,🤖 Bot,"Opens 1 Jira ticket per IT tool and emails the Brand Contact for brand tools, with the ready request text. Saves ticket numbers + dates."
+1. BEFORE,10 business days before,Check laptops and headsets are ordered.,Trainer → IT,False,🤖 Bot,Opens the Jira hardware ticket and tracks it.
+1. BEFORE,5 business days before,"Book the training room, or create the video link. Usually done through Zoom",Trainer,False,🤖 Bot,Creates the Zoom meetings for all 10 days and puts the links in the invites.
+1. BEFORE,5 business days before,Confirm co-trainers / SMEs for each session.,Trainer,False,🤝 Bot + you,Sends each SME their sessions on Slack. They confirm with a ✅.
+1. BEFORE,5 business days before,"Adapt the Training plan to this class (languages, extra brand time, shadowing slots).",Trainer,False,🤝 Bot + you,"Builds each hire's personal plan: both brands, or one brand + a case-practice day on the other brand's day. You tweak it."
+1. BEFORE,5 business days before,Check every deck against the Nimbo Guidelines. Anything outdated → fix it or report it on Slack before the class.,Trainer,False,👤 You,(Next: Nimbo decks are generated from the Guidelines and checked automatically: roadmap F15.)
+1. BEFORE,5 business days before,"Book: Meet the Team session, buddy 1:1s, shadowing slots, quality session.",Trainer,False,🤖 Bot,"Sends calendar invites: Meet the Team, buddy 1:1s, shadowing, quality session."
+1. BEFORE,3 business days before,"Create the class Slack channel: #class-[day][mon]-[year], e.g. #class-16nov-2026.",Trainer,False,🤖 Bot,"Creates #class-[day][mon]-[year] (e.g. #class-16nov-2026) from the start date, adds the trainer and posts the class sheet link."
+1. BEFORE,Friday before start,"Send the welcome email: start date and time, video link, training dates, schedule (Mon–Fri), who the trainer is.",Trainer,False,🤖 Bot,"Sends the welcome email + Day 1 invite on the Friday before, by itself."
+1. BEFORE,1 business day before,Check every access is confirmed. Missing → tag the Customer Care manager.,Trainer,False,🤖 Bot,Checks every Jira ticket. Still open → alert to you + the Customer Care manager.
+1. BEFORE,1 business day before,Prepare icebreakers and energizers for the week.,Trainer,False,🤝 Bot + you,"Suggests icebreakers from the list for Days 1, 2 and 6. You pick."
+2. DAY 1,Day 1,"Welcome, introductions (name, how they like to be called, pronouns, CS experience, favourite brand, fun fact).",Trainer,False,👤 You,—
+2. DAY 1,Day 1,"Share the agenda and expectations: camera on, mute when not speaking, be on time, phone away, breaks on schedule.",Trainer,False,👤 You,—
+2. DAY 1,Day 1,Explain attendance: confirmed by email every day. Any absence needs a justification. No unjustified absences.,Trainer,False,🤝 Bot + you,Posts a morning check-in in the class channel. Answers fill in attendance. You fix exceptions.
+2. DAY 1,Day 1,Tell each joiner who their supervisor and buddy are.,Trainer,False,🤖 Bot,Sends each joiner a Slack message introducing their supervisor and buddy.
+2. DAY 1,Day 1,"Add everyone to Slack: class channel, #cs_all, #cs_news, #cs_help, #ask-nimbo. Explain each one.",Trainer,False,🤖 Bot,"Adds each joiner to the class channel and #cs_all, #cs_news, #cs_help, #ask-nimbo once they've joined Slack."
+2. DAY 1,Day 1,"Check every login works (Salesforce, Talkdesk, Shopify, Slack, Notion + brand tools: Global-e, Aglaia returns portal, Loop). Problems → report the same day.",Trainer,False,🤝 Bot + you,Posts a login checklist. Joiners tick what works; problems are flagged to you.
+2. DAY 1,Day 1,Confirm everyone has a headset.,Trainer,False,👤 You,—
+2. DAY 1,Day 1,"Bookmark session: Guidelines link, Templates, Salesforce, Talkdesk, Shopify, brand tools (Aglaia: Global-e + returns portal · Kairos: Loop), FedEx and UPS tracking, Notion.",Trainer,False,🤖 Bot,Posts the bookmarks list in the class channel.
+3. EVERY DAY,Every morning,"Take attendance in the Trainee tracker (P = present, L = late, A = absent).",Trainer,False,🤝 Bot + you,Same morning check-in as Day 1 (attendance).
+3. EVERY DAY,Every morning,"5–10 min recap: FAQ from yesterday, quick questions.",Trainer,False,🤝 Bot + you,"Posts yesterday's top questions from the AI buddy, to recap."
+3. EVERY DAY,Mid-day,Trainer moment: check the class's energy and morale. Low energy → 5-min break or energizer.,Trainer,False,👤 You,—
+3. EVERY DAY,Every day,"Write 1–2 feedback bullets per trainee (attitude, retention). Sign and date them.",Trainer,False,👤 You,"(v2: you write bullets, the AI drafts the feedback.)"
+3. EVERY DAY,Every day,"Red flags (lateness, behaviour, disengagement) → tell the supervisor the same day.",Trainer,False,👤 You,—
+3. EVERY DAY,Every day,"Questions you couldn't answer → find the answer, share it next morning, and add it to the Guidelines if it's missing.",Trainer,False,🤖 Bot,Logs every question the buddy couldn't answer. Friday: drafts the missing guideline rows for you to approve.
+3. EVERY DAY,End of day,Wrap-up: what we learned today + tomorrow's agenda.,Trainer,False,🤖 Bot,Posts tomorrow's agenda in the class channel at the end of the day.
+3. EVERY DAY,End of day,Update the access checklist. Anything still missing → chase it.,Trainer,False,🤖 Bot,Checks open access tickets every day and chases them.
+4. WEEK 1 END,Day 5,Week 1 quiz (Google Form) + correction together.,Trainer,False,🤖 Bot,Sends the quiz and scores it into the Trainee tracker.
+4. WEEK 1 END,Day 5,Ask the class for their favourite moment of the week. Note what to improve.,Trainer,False,👤 You,—
+5. WEEK 2,Day 6,"Explain Talkdesk statuses (Available, Break, Lunch, After-call work, Training, Offline) and that they log in every morning.",Trainer,False,👤 You,—
+5. WEEK 2,Day 6,"Explain how to use backlog time well (open cases, follow-ups, child cases).",Trainer,False,👤 You,—
+5. WEEK 2,Day 8,Tell them that after training they follow their real schedule (start times may change).,Trainer,False,👤 You,—
+5. WEEK 2,Day 9,Ask supervisors to add the joiners to the team dashboard.,Trainer → Supervisor,False,🤖 Bot,Messages the supervisors to add the joiners to the dashboard.
+5. WEEK 2,Day 10,Final assessments (Tools & processes + Brands) + correction together.,Trainer,False,🤝 Bot + you,Scores the assessments automatically. You run the correction.
+5. WEEK 2,Day 10,First live calls and cases with their buddy.,Trainer + Buddy,False,👤 You,—
+5. WEEK 2,Day 10,End-of-training survey (Google Form).,Trainer,False,🤖 Bot,Sends the survey link and collects answers.
+6. AFTER,Day 10,Fill in every trainee's scores and feedback in the Trainee tracker.,Trainer,False,🤝 Bot + you,Scores land by themselves. You add feedback (AI drafts it in v2).
+6. AFTER,Day 11,"Send the training report to each supervisor (scores, band, attitude, retention, final feedback).",Trainer,False,🤝 Bot + you,Drafts each training report with Claude. You edit and send.
+6. AFTER,Day 11,Update the team skills matrix.,Trainer,False,👤 You,—
+6. AFTER,Day 11,Add the new joiners to the monthly quiz list.,Trainer,False,🤖 Bot,Adds the joiners to the monthly quiz list.
+6. AFTER,Day 12,Review the survey answers. Update decks and guidelines with what didn't work.,Trainer,False,🤝 Bot + you,"Summarises the survey answers with Claude: top 3 wins, top 3 fixes."
+7. FOLLOW-UPS,Go-live + 14 days,"Check-in 1 (about when probation ends): KPIs vs target, how they feel, top doubts. Fill in the Follow-ups tab, send the summary email, share notes with the supervisor.",Trainer + Supervisor,False,🤝 Bot + you,"Books the check-in, then drafts the summary email from the KPIs."
+7. FOLLOW-UPS,Go-live + 1 month,"Check-in 2: KPIs vs target + ONE focus until next time. Fill in the Follow-ups tab, send the summary email.",Trainer,False,🤝 Bot + you,"Books the check-in, then drafts the summary email."
+7. FOLLOW-UPS,Go-live + 2 months,"Check-in 3: KPIs vs target + quality review with the supervisor. Fill in the Follow-ups tab, send the summary email.",Trainer + Supervisor,False,🤝 Bot + you,"Books the check-in, then drafts the summary email."
+7. FOLLOW-UPS,Go-live + 3 months,"Final check-in: KPIs, wins, extra support needed? Fill in the Follow-ups tab, send the summary email. Archive the class channel.",Trainer + Supervisor,False,🤝 Bot + you,"Books the final check-in, drafts the summary, archives the class channel."

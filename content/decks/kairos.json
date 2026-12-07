@@ -1,0 +1,310 @@
+{
+ "session": "kairos",
+ "day": 9,
+ "title": "Brand training: Kairos",
+ "subtitle": "Consignment, authentication and the Kairos way",
+ "slides": [
+  {
+   "type": "title"
+  },
+  {
+   "type": "bullets",
+   "title": "Agenda",
+   "bullets": [
+    {
+     "text": "1 · Who is Kairos?"
+    },
+    {
+     "text": "2 · Consignment and authentication"
+    },
+    {
+     "text": "3 · Tone of voice"
+    },
+    {
+     "text": "4 · Service rules that are only Kairos's"
+    },
+    {
+     "text": "5 · Sellers, marketplaces and the store"
+    },
+    {
+     "text": "6 · Activity"
+    },
+    {
+     "text": "7 · Q&A"
+    }
+   ]
+  },
+  {
+   "type": "section",
+   "number": "1",
+   "title": "Who is Kairos?"
+  },
+  {
+   "type": "bullets",
+   "title": "Kairos at a glance",
+   "bullets": [
+    {
+     "text": "A sneaker & streetwear resale marketplace: rare and sold-out pairs, sold by trusted sellers",
+     "src": [
+      "OV:What"
+     ]
+    },
+    {
+     "text": "Sells in its New York store + website + Amazon + TikTok Shop",
+     "src": [
+      "OV:Where it sells"
+     ]
+    },
+    {
+     "text": "Mostly US sneakerheads. They expect fast, efficient, product-expert service",
+     "src": [
+      "OV:Customers"
+     ]
+    },
+    {
+     "text": "Brand training: the Kairos Academy e-learning course (Day 9)",
+     "src": [
+      "OV:Aglaia / Kairos Academy",
+      "NH:Kairos Academy (e-learning)"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "section",
+   "number": "2",
+   "title": "Consignment and authentication"
+  },
+  {
+   "type": "steps",
+   "title": "How a pair gets to the customer",
+   "steps": [
+    {
+     "head": "Consignment",
+     "text": "Sellers send their pairs to Kairos",
+     "src": [
+      "OV:Consignment"
+     ]
+    },
+    {
+     "head": "Authentication",
+     "text": "Every pair is authenticated before it ships",
+     "src": [
+      "OV:What"
+     ]
+    },
+    {
+     "head": "Processing",
+     "text": "3 business days, because every pair is authenticated",
+     "src": [
+      "OV:Processing time"
+     ]
+    },
+    {
+     "head": "Seller paid",
+     "text": "Kairos pays the seller after the sale",
+     "src": [
+      "OV:Consignment"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Questions only Kairos gets",
+   "bullets": [
+    {
+     "text": "\"Why is my size more expensive?\" Normal: each size is sold by a different seller. We always show the best price available",
+     "src": [
+      "GL:Price differs by size",
+      "DT:Day 9"
+     ]
+    },
+    {
+     "text": "\"Back in stock?\" Never promise: every pair is unique stock from a seller. Suggest 'Notify me'",
+     "src": [
+      "GL:Back in stock?"
+     ]
+    },
+    {
+     "text": "\"I think it's fake\": every pair is authenticated. Photos (box, labels, insole, size tag) → Brand ticket",
+     "src": [
+      "GL:Not authentic?"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "section",
+   "number": "3",
+   "title": "Tone of voice"
+  },
+  {
+   "type": "bullets",
+   "title": "Sounding like Kairos",
+   "bullets": [
+    {
+     "text": "Friendly, confident, quick. Show you know the product. Lead the conversation politely",
+     "src": [
+      "OV:Tone of voice"
+     ]
+    },
+    {
+     "text": "Greeting: \"Thanks for calling Kairos, my name is ___. How can I help?\"",
+     "src": [
+      "OV:Phone greeting"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "section",
+   "number": "4",
+   "title": "Service rules that are only Kairos's"
+  },
+  {
+   "type": "two_col",
+   "title": "Only at Kairos",
+   "left_head": "Topic",
+   "right_head": "Kairos rule",
+   "rows": [
+    {
+     "left": "Couriers",
+     "right": "UPS inside the US · FedEx for international orders",
+     "src": [
+      "OV:Courier"
+     ]
+    },
+    {
+     "left": "Duties",
+     "right": "US: sales tax at checkout, no duties. Outside the US: the customer pays duties at delivery (DDU)",
+     "src": [
+      "OV:Duties & taxes"
+     ]
+    },
+    {
+     "left": "Returns",
+     "right": "Label + drop-off. Return fee from the refund: $15 (US) / €20 (rest of world). US 5 days · rest of world 14",
+     "src": [
+      "OV:How to return",
+      "OV:Return costs",
+      "OV:Return window"
+     ]
+    },
+    {
+     "left": "Delay",
+     "right": "Kairos gives no code. Paid express and it arrived late → refund the express cost",
+     "src": [
+      "OV:Delay compensation",
+      "GL:Order delay"
+     ]
+    },
+    {
+     "left": "No price match, no gift wrapping, no first-order discount",
+     "right": "Prices change with sellers all the time",
+     "src": [
+      "OV:Price match",
+      "OV:Gift wrapping",
+      "OV:First-order discount"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "section",
+   "number": "5",
+   "title": "Sellers, marketplaces and the store"
+  },
+  {
+   "type": "two_col",
+   "title": "Who handles what",
+   "left_head": "Situation",
+   "right_head": "What you do",
+   "rows": [
+    {
+     "left": "A seller (consignment) contacts us",
+     "right": "We help buyers only: give the Sellers Team email. Nobody answers them → tell your Senior",
+     "src": [
+      "GL:Seller / consignment"
+     ]
+    },
+    {
+     "left": "An Amazon / TikTok Shop order",
+     "right": "Don't solve it: Slack workflow 'Marketplace case' with the case number",
+     "src": [
+      "GL:Marketplace case"
+     ]
+    },
+    {
+     "left": "A New York store purchase",
+     "right": "Agents can't see store orders: email the Kairos store team",
+     "src": [
+      "GL:Store purchase",
+      "OV:Store"
+     ]
+    },
+    {
+     "left": "A US consumer complaint",
+     "right": "Don't reply to the customer. Send it to your Senior in #cs_help",
+     "src": [
+      "GL:US consumer complaint"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "two_col",
+   "title": "Your Kairos toolkit",
+   "left_head": "Tool",
+   "right_head": "What for",
+   "rows": [
+    {
+     "left": "Shopify: Kairos",
+     "right": "Orders, tracking, refunds, chargeback flags",
+     "src": [
+      "NH:Shopify: Kairos"
+     ]
+    },
+    {
+     "left": "Loop (Kairos)",
+     "right": "Returns: labels, return status and return refunds",
+     "src": [
+      "OV:Loop (Kairos)"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "activity",
+   "title": "Which call would you pick?",
+   "bullets": [
+    {
+     "text": "Your trainer shows 5 incoming Kairos calls. In pairs, pick one and role play it"
+    },
+    {
+     "text": "Lead the conversation politely, and show you know the product",
+     "src": [
+      "OV:Tone of voice"
+     ]
+    },
+    {
+     "text": "Before you answer: website, store or marketplace order?",
+     "src": [
+      "GL:Marketplace case",
+      "GL:Store purchase"
+     ]
+    },
+    {
+     "text": "The class gives feedback: did it sound like Kairos?"
+    }
+   ],
+   "notes": "Ideas: size price difference, Amazon order delay (Marketplace case), seller asking about payment (Sellers Team), duties in Germany (DDU), late return on day 10 in the US (window + 7 days with photos)."
+  },
+  {
+   "type": "section",
+   "number": "7",
+   "title": "Q&A",
+   "subtitle": "Stuck later? Ask Nimbo Buddy in #ask-nimbo"
+  }
+ ]
+}

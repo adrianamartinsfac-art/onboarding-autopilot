@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nimbo Bot Privacy</title>
+<meta name="description" content="Privacy policy for Nimbo Bot, the Onboarding Autopilot portfolio project.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Tinos:ital,wght@0,400;0,700;1,400&family=IBM+Plex+Mono:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+  /* Same look as the home page: hacker cute. */
+  :root { --bg:#ffffff; --fg:#111111; --muted:#3a3a3a; --pink:#00a35c; --hi:#7cffb2; --green:#7cffb2; --ink:#111111; --card:#ffffff; --codebg:#111111; }
+  @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+    --bg:#0d0d0f; --fg:#f2f2f2; --muted:#c4c4c8; --pink:#3ddc84; --hi:#7cffb2; --green:#7cffb2; --ink:#f2f2f2; --card:#151518; --codebg:#26262b; } }
+  :root[data-theme="dark"] { --bg:#0d0d0f; --fg:#f2f2f2; --muted:#c4c4c8; --pink:#3ddc84; --hi:#7cffb2; --green:#7cffb2; --ink:#f2f2f2; --card:#151518; --codebg:#26262b; }
+  * { box-sizing:border-box; }
+  html { -webkit-text-size-adjust:100%; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:400 15px/1.75 "IBM Plex Mono",ui-monospace,monospace; }
+  main { max-width:760px; margin:0 auto; padding:56px 20px 48px; }
+  a { color:var(--pink); text-decoration-thickness:2px; text-underline-offset:3px; }
+  code { background:var(--codebg); color:var(--green); padding:1px 6px; }
+  .kicker { display:inline-block; background:var(--ink); color:var(--bg); padding:4px 10px; font-size:13px; }
+  .kicker a { color:var(--bg); }
+  .cursor { display:inline-block; width:.55em; height:1em; background:var(--pink); vertical-align:-.15em; margin-left:4px; animation:blink 1s steps(1) infinite; }
+  @keyframes blink { 50% { opacity:0; } }
+  @media (prefers-reduced-motion: reduce) { .cursor { animation:none; } }
+  h1 { font:400 clamp(36px,6vw,54px)/1.05 "Times New Roman",Tinos,Times,serif; letter-spacing:-.02em; margin:20px 0 10px; }
+  .date { color:var(--pink); font-size:13px; margin:0 0 32px; padding-bottom:24px; border-bottom:2px solid var(--ink); }
+  h2 { font:400 26px/1.2 "Times New Roman",Tinos,Times,serif; letter-spacing:-.01em; margin:40px 0 12px; }
+  h2::before { content:"> "; color:var(--pink); font:600 .6em "IBM Plex Mono",monospace; vertical-align:.2em; }
+  p { margin:0 0 14px; }
+  ul { padding-left:0; list-style:none; margin:0 0 14px; }
+  li { padding:6px 0 6px 26px; position:relative; }
+  li::before { content:"■"; position:absolute; left:2px; color:var(--pink); font-size:11px; top:8px; }
+  footer { margin-top:52px; padding-top:16px; border-top:2px solid var(--ink); font-size:13px; display:flex; justify-content:space-between; gap:16px; flex-wrap:wrap; }
+</style>
+</head>
+<body>
+<main>
+  <div class="kicker" style="color:var(--accent);font-size:13px">&gt; nimbo_bot/privacy</div>
+  <h1>Nimbo Bot: privacy policy</h1>
+  <p class="date">Last updated: 15 November 2026</p>
+
+  <p>Nimbo Bot is part of <a href="index.html">Onboarding Autopilot</a>, a personal portfolio project. It is used only by its developer, in a demo Slack workspace for a fictional company.</p>
+
+  <h2>What the bot accesses in Google</h2>
+  <ul>
+    <li>Only the Google Drive files that the bot itself creates (the Google permission called <em>drive.file</em>): one folder and one spreadsheet per training class.</li>
+    <li>It cannot see, open or change any other file in the Google account.</li>
+    <li>Apart from these Drive files, Google Calendar and sending email (below), it does not access Contacts or any other Google service.</li>
+  </ul>
+
+  <h2>Google Calendar</h2>
+  <ul>
+    <li>The bot creates calendar invites for onboarding sessions (for example Day 1 training and "Meet the team"), with the Zoom link inside, and adds the trainer, the new hire, the supervisor and the buddy as guests. Google sends the invite emails.</li>
+    <li>The Google permission it holds lets it manage calendar events. It only uses it to create, update or cancel the onboarding events it created itself. It does not read, change or delete any other event.</li>
+    <li>Planned, not active yet: checking free/busy times to find a shared slot for a meeting. This page will be updated before it is switched on.</li>
+  </ul>
+
+  <h2>Gmail: sending only</h2>
+  <ul>
+    <li>The bot sends one welcome email to each new hire from the trainer's Gmail, using the trainer's own template (trainer, first day, training dates, supervisor and buddy). The trainer can send it straight away or schedule it for the Friday before the start date.</li>
+    <li>The permission it holds (<em>gmail.send</em>) lets it send email only. It cannot read, search, change or delete anything in the mailbox.</li>
+  </ul>
+
+  <h2>What data it handles</h2>
+  <ul>
+    <li>Details typed into the bot's onboarding form (name, work email, start date, training choices) for fictional demo trainees.</li>
+    <li>This data is written to the spreadsheets above and a backup file on the developer's private server.</li>
+  </ul>
+
+  <h2>What it never does</h2>
+  <ul>
+    <li>It never sells, shares or transfers data to anyone.</li>
+    <li>It never uses Google data for advertising or to train AI models.</li>
+    <li>Use of information received from Google APIs follows the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</li>
+  </ul>
+
+  <h2>Removing access</h2>
+  <p>Access can be removed at any time at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>. Deleting the spreadsheets deletes the data in them.</p>
+
+  <h2>Contact</h2>
+  <p>Questions: use the support email shown on the Google sign-in screen for Nimbo Bot.</p>
+
+  <footer>Onboarding Autopilot · by Adriana Martins</footer>
+</main>
+</body>
+</html>

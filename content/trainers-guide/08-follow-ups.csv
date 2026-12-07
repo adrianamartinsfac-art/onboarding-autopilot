@@ -1,0 +1,11 @@
+KPI TARGETS (after go-live),,,,,,,,,,
+KPI,14 days,1 month,2 months,3 months,,,,,,
+"AHT, phone (minutes, lower is better)",10,9,8,7,,,,,,
+CSAT,80%,85%,88%,90%,,,,,,
+FCR (first contact resolution),60%,65%,70%,75%,,,,,,
+Quality score,75%,80%,85%,85%,,,,,,
+Contacts per day,20,30,40,45,,,,,,
+,,,,,,,,,,
+CHECK-INS,,,,,,,,,,
+Name,Check-in,Date,AHT (min),CSAT,FCR,Quality,Contacts/day,Wins,Focus until next check-in,Support needed
+Example: Alex Rivera,14 days,2026-12-29,9.5,83%,62%,78%,24,Great feedback from 2 Circle clients. Solid on refunds.,Lower AHT: use templates instead of typing from scratch.,1 shadowing session on lost packages with the buddy.

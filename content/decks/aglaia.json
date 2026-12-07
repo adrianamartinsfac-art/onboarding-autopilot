@@ -1,0 +1,315 @@
+{
+ "session": "aglaia",
+ "day": 8,
+ "title": "Brand training: Aglaia",
+ "subtitle": "Luxury, Circle clients and Aglaia service rules",
+ "slides": [
+  {
+   "type": "title"
+  },
+  {
+   "type": "bullets",
+   "title": "Agenda",
+   "bullets": [
+    {
+     "text": "1 · Who is Aglaia?"
+    },
+    {
+     "text": "2 · Tone of voice"
+    },
+    {
+     "text": "3 · Aglaia Circle and stylists"
+    },
+    {
+     "text": "4 · Service rules that are only Aglaia's"
+    },
+    {
+     "text": "5 · Tools and channels"
+    },
+    {
+     "text": "6 · Activity"
+    },
+    {
+     "text": "7 · Q&A"
+    }
+   ]
+  },
+  {
+   "type": "section",
+   "number": "1",
+   "title": "Who is Aglaia?"
+  },
+  {
+   "type": "bullets",
+   "title": "Aglaia at a glance",
+   "bullets": [
+    {
+     "text": "A luxury multi-brand boutique: designer clothes, bags, shoes and accessories",
+     "src": [
+      "OV:What"
+     ]
+    },
+    {
+     "text": "Sells in its Paris flagship store + on its website",
+     "src": [
+      "OV:Where it sells"
+     ]
+    },
+    {
+     "text": "Luxury clients, many VIPs. They expect warm, personal, expert service",
+     "src": [
+      "OV:Customers"
+     ]
+    },
+    {
+     "text": "Brand training: the Aglaia Academy e-learning course (Day 8)",
+     "src": [
+      "OV:Aglaia / Kairos Academy",
+      "NH:Aglaia Academy (e-learning)"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "section",
+   "number": "2",
+   "title": "Tone of voice"
+  },
+  {
+   "type": "bullets",
+   "title": "Sounding like Aglaia",
+   "bullets": [
+    {
+     "text": "Warm, elegant, personal. Use their name. Never rushed",
+     "src": [
+      "OV:Tone of voice"
+     ]
+    },
+    {
+     "text": "Greeting: \"Welcome to Aglaia, my name is ___. How may I help you today?\"",
+     "src": [
+      "OV:Phone greeting"
+     ]
+    },
+    {
+     "text": "\"I think it's fake\"? Never argue: everything comes from the official designers. Photos → Brand ticket",
+     "src": [
+      "GL:Not authentic?"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "section",
+   "number": "3",
+   "title": "Aglaia Circle and stylists"
+  },
+  {
+   "type": "two_col",
+   "title": "Aglaia Circle (VIP)",
+   "left_head": "Circle",
+   "right_head": "Circle Gold",
+   "rows": [
+    {
+     "left": "€5,000 spent in 12 months",
+     "right": "€15,000 in 12 months, with a personal stylist",
+     "src": [
+      "OV:VIP program"
+     ]
+    },
+    {
+     "left": "Invitation by email. Can't be requested",
+     "right": "Gold: tell their stylist after you help them (#aglaia-stylists)",
+     "src": [
+      "GL:Join the Circle",
+      "GL:Circle client (VIP)"
+     ]
+    },
+    {
+     "left": "Nimbo and Aglaia staff can't join",
+     "right": "Stylist requests are pre-approved: do them within 30 min",
+     "src": [
+      "OV:VIP program",
+      "GL:Stylist request"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Serving a Circle client",
+   "bullets": [
+    {
+     "text": "Check the Circle tag in Shopify BEFORE you answer",
+     "src": [
+      "GL:Circle client (VIP)",
+      "DT:Day 8"
+     ]
+    },
+    {
+     "text": "They have extra exceptions in P4, P5 and P6 (lost package, missing item, lost return)",
+     "src": [
+      "GL:Circle client (VIP)",
+      "P4.7",
+      "P5.6",
+      "P6.4"
+     ]
+    },
+    {
+     "text": "Stylist request in #aglaia-stylists? React with ✅ so others know you're on it. Not sure → Senior",
+     "src": [
+      "GL:Stylist request",
+      "OV:Aglaia stylists"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "section",
+   "number": "4",
+   "title": "Service rules that are only Aglaia's"
+  },
+  {
+   "type": "two_col",
+   "title": "Only at Aglaia",
+   "left_head": "Topic",
+   "right_head": "Aglaia rule",
+   "rows": [
+    {
+     "left": "Duties",
+     "right": "Always included in the price (DDP). The customer never pays at the door",
+     "src": [
+      "OV:Duties & taxes"
+     ]
+    },
+    {
+     "left": "Returns",
+     "right": "Free FedEx pickup, booked in their account. 14 days (agents up to 30)",
+     "src": [
+      "OV:How to return",
+      "OV:Return window"
+     ]
+    },
+    {
+     "left": "Price match",
+     "right": "Our own price dropped within 7 days → refund the difference, once per customer",
+     "src": [
+      "OV:Price match"
+     ]
+    },
+    {
+     "left": "Delay / out of stock",
+     "right": "Aglaia: real delay or out of stock → apologise + 10% code for the next order",
+     "src": [
+      "GL:Order delay",
+      "OV:Delay compensation",
+      "OV:Out of stock after ordering"
+     ]
+    },
+    {
+     "left": "Extras",
+     "right": "Free gift wrapping (at checkout only) · 10% off the first order with the newsletter",
+     "src": [
+      "OV:Gift wrapping",
+      "OV:First-order discount"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "The Paris store",
+   "bullets": [
+    {
+     "text": "Curated selection: not everything online is in store",
+     "src": [
+      "OV:Store"
+     ]
+    },
+    {
+     "text": "Click & Collect: chosen at checkout, kept for 14 days. Bring ID",
+     "src": [
+      "GL:Click & Collect"
+     ]
+    },
+    {
+     "text": "Store stock or store purchases → email the store team (reply within 24h). Urgent → Slack #aglaia-store",
+     "src": [
+      "OV:Store",
+      "GL:Store purchase",
+      "GL:Store stock"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "section",
+   "number": "5",
+   "title": "Tools and channels"
+  },
+  {
+   "type": "two_col",
+   "title": "Your Aglaia toolkit",
+   "left_head": "Tool",
+   "right_head": "What for",
+   "rows": [
+    {
+     "left": "Shopify: Aglaia",
+     "right": "Orders, tracking, refunds, Circle tags, chargeback flags",
+     "src": [
+      "NH:Shopify: Aglaia"
+     ]
+    },
+    {
+     "left": "Global-e (Aglaia)",
+     "right": "Order history: past orders, payments and duties",
+     "src": [
+      "OV:Global-e (Aglaia)"
+     ]
+    },
+    {
+     "left": "Aglaia returns portal",
+     "right": "Returns: pickups, return status and return refunds",
+     "src": [
+      "OV:Aglaia returns portal"
+     ]
+    },
+    {
+     "left": "#aglaia-stylists · #aglaia-store",
+     "right": "Stylist requests and store questions. Added on Day 8",
+     "src": [
+      "NH:Brand Slack channels (#aglaia-stylists, #aglaia-store)"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "activity",
+   "title": "Aglaia case practice",
+   "bullets": [
+    {
+     "text": "Your trainer shares 5 Aglaia cases, including a Circle Gold client"
+    },
+    {
+     "text": "For each: check the Circle tag first. Which rule or exception applies?",
+     "src": [
+      "GL:Circle client (VIP)"
+     ]
+    },
+    {
+     "text": "Write the reply in the Aglaia tone: warm, elegant, personal"
+    },
+    {
+     "text": "Then: the Aglaia quiz"
+    }
+   ],
+   "notes": "Ideas: Circle Gold lost parcel under €2,000 (P4 step 7 + tell the stylist), price dropped 5 days after ordering, store purchase return, gift wrap after checkout (not possible), Click & Collect pick-up."
+  },
+  {
+   "type": "section",
+   "number": "7",
+   "title": "Q&A",
+   "subtitle": "Stuck later? Ask Nimbo Buddy in #ask-nimbo"
+  }
+ ]
+}

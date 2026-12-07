@@ -1,0 +1,220 @@
+{
+ "session": 10,
+ "day": 4,
+ "title": "Order delay",
+ "subtitle": "Still processing, or really late? (P2)",
+ "slides": [
+  {
+   "type": "title"
+  },
+  {
+   "type": "bullets",
+   "title": "Agenda",
+   "bullets": [
+    {
+     "text": "1 · Processing vs delayed"
+    },
+    {
+     "text": "2 · How can I help? P2 step by step"
+    },
+    {
+     "text": "3 · Talking to the customer"
+    },
+    {
+     "text": "4 · Activity: the crime scene"
+    },
+    {
+     "text": "5 · Q&A"
+    }
+   ]
+  },
+  {
+   "type": "section",
+   "number": "1",
+   "title": "Processing vs delayed"
+  },
+  {
+   "type": "two_col",
+   "title": "How long does processing take?",
+   "left_head": "AGLAIA",
+   "right_head": "KAIROS",
+   "rows": [
+    {
+     "left": "2 business days (Mon–Fri)",
+     "right": "3 business days (Mon–Fri), because every pair is authenticated",
+     "src": [
+      "OV:Processing time"
+     ]
+    },
+    {
+     "left": "Orders after 18:00 Paris time count from the next business day",
+     "right": "Orders after 18:00 New York time count from the next business day",
+     "src": [
+      "OV:Processing time"
+     ]
+    },
+    {
+     "left": "Inside 2 business days → still processing: reassure",
+     "right": "Website orders: inside 3 business days → still processing: reassure",
+     "src": [
+      "GL:Is my order late?"
+     ]
+    }
+   ],
+   "notes": "Daily tip for today: count business days, not calendar days."
+  },
+  {
+   "type": "bullets",
+   "title": "Count it like a pro",
+   "bullets": [
+    {
+     "text": "Count business days, not calendar days. Weekends and holidays don't count",
+     "src": [
+      "DT:Day 4",
+      "P2.1"
+     ]
+    },
+    {
+     "text": "Ordered after 18:00 (the brand's local time)? It counts from the next business day",
+     "src": [
+      "P2.1"
+     ]
+    },
+    {
+     "text": "Pre-orders count from the date on the product page",
+     "src": [
+      "P2.1"
+     ]
+    },
+    {
+     "text": "Still processing? Template 'Order processing (not late)'",
+     "src": [
+      "TP:Order processing (not late)"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "section",
+   "number": "2",
+   "title": "How can I help?"
+  },
+  {
+   "type": "steps",
+   "title": "Processing or delayed? (P2)",
+   "steps": [
+    {
+     "head": "1 · When?",
+     "text": "Find the order date and time. After 18:00 = from the next business day",
+     "src": [
+      "P2.1"
+     ]
+    },
+    {
+     "head": "2 · Compare",
+     "text": "Aglaia 2 business days · Kairos 3. Inside it: reassure + give the expected date",
+     "src": [
+      "P2.2"
+     ]
+    },
+    {
+     "head": "3 · Not shipped?",
+     "text": "Brand ticket: 'Is it in stock and when will it ship?'",
+     "src": [
+      "P2.3"
+     ]
+    },
+    {
+     "head": "4 · Shipped, stuck?",
+     "text": "1–4 business days reassure · 5–6 DS ticket 'Tracking check' · 7+ → P4",
+     "src": [
+      "P2.4"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "two_col",
+   "title": "A real delay: what we offer",
+   "left_head": "AGLAIA",
+   "right_head": "KAIROS",
+   "rows": [
+    {
+     "left": "Apologise + 10% code for the next order",
+     "right": "Apologise. No code",
+     "src": [
+      "GL:Order delay",
+      "OV:Delay compensation"
+     ]
+    },
+    {
+     "left": "—",
+     "right": "Website orders: paid express and it arrived late → refund the express cost",
+     "src": [
+      "GL:Order delay"
+     ]
+    }
+   ],
+   "notes": "Kairos marketplace orders (Amazon / TikTok): Marketplace Team, Slack workflow 'Marketplace case'."
+  },
+  {
+   "type": "section",
+   "number": "3",
+   "title": "Talking to the customer"
+  },
+  {
+   "type": "bullets",
+   "title": "Say it right",
+   "bullets": [
+    {
+     "text": "Tell them the next step and WHEN you'll update them. Follow up by email",
+     "src": [
+      "P2.5"
+     ]
+    },
+    {
+     "text": "Never promise what you don't control: delivery dates, restocks",
+     "src": [
+      "OV:3"
+     ]
+    },
+    {
+     "text": "Ticket open with the brand? Template 'Order delay: checking'. Solved? 'Order delay: shipped + compensation'",
+     "src": [
+      "TP:Order delay: checking",
+      "TP:Order delay: shipped + compensation"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "activity",
+   "title": "The crime scene",
+   "bullets": [
+    {
+     "text": "Each team gets 4 order 'case files': order date and time, brand, tracking"
+    },
+    {
+     "text": "Verdict for each: still processing or delayed? Count business days",
+     "src": [
+      "P2.1",
+      "P2.2"
+     ]
+    },
+    {
+     "text": "Then the next step: reassure, Brand ticket, DS ticket or P4?"
+    },
+    {
+     "text": "Present one case to the class, with the message you'd send"
+    }
+   ],
+   "notes": "Include a Friday 19:00 order (counts from Monday), a Kairos order on day 3 (still processing), a label-only order, and a parcel with 6 business days of no movement."
+  },
+  {
+   "type": "section",
+   "number": "5",
+   "title": "Q&A",
+   "subtitle": "Stuck later? Ask Nimbo Buddy in #ask-nimbo"
+  }
+ ]
+}

@@ -1,0 +1,241 @@
+{
+ "session": 12,
+ "day": 5,
+ "title": "Fraud",
+ "subtitle": "Blocked accounts, payment checks, victims and chargebacks",
+ "slides": [
+  {
+   "type": "title"
+  },
+  {
+   "type": "bullets",
+   "title": "Agenda",
+   "bullets": [
+    {
+     "text": "1 · The Fraud Team and you"
+    },
+    {
+     "text": "2 · Payment checks and blocked accounts"
+    },
+    {
+     "text": "3 · Victims of fraud"
+    },
+    {
+     "text": "4 · Chargebacks"
+    },
+    {
+     "text": "5 · Hacked accounts and the police"
+    },
+    {
+     "text": "6 · Activity"
+    },
+    {
+     "text": "7 · Q&A"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "The Fraud Team and you",
+   "bullets": [
+    {
+     "text": "Fraud Team: blocked accounts, payment checks, victims of fraud, chargebacks, hacked accounts, requests from police",
+     "src": [
+      "OV:Fraud Team"
+     ]
+    },
+    {
+     "text": "How: CC (child case) 'Fraud'. They answer within 24 business hours",
+     "src": [
+      "OV:Fraud Team"
+     ]
+    },
+    {
+     "text": "Never tell a customer they look like fraud. It's 'a standard security check to protect them'",
+     "src": [
+      "P9.4",
+      "DT:Day 5"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "section",
+   "number": "2",
+   "title": "Payment checks and blocked accounts"
+  },
+  {
+   "type": "two_col",
+   "title": "Payment check situations (P9)",
+   "left_head": "The customer says",
+   "right_head": "What we do",
+   "rows": [
+    {
+     "left": "\"I got a possible cancellation email\"",
+     "right": "Order under review: Fraud answers within 24 business hours. Don't share details of the check. After that → Fraud ticket",
+     "src": [
+      "GL:Order under review",
+      "P9.2"
+     ]
+    },
+    {
+     "left": "\"My order was cancelled after I paid\"",
+     "right": "Cancelled by the payment check: can't be brought back. Refund is automatic (up to 10 business days). They check with their bank, then order again",
+     "src": [
+      "P9.1"
+     ]
+    },
+    {
+     "left": "\"My payment keeps failing\"",
+     "right": "Check Shopify for a block → Fraud ticket. Answer within 24 business hours (Friday → Monday)",
+     "src": [
+      "P9.3",
+      "GL:Blocked account"
+     ]
+    },
+    {
+     "left": "\"I was charged twice\"",
+     "right": "Usually a pre-authorisation: released automatically within 10 business days. 2 real orders in Shopify? Offer to cancel one",
+     "src": [
+      "GL:Charged twice / charged but no order"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "section",
+   "number": "3",
+   "title": "Victims of fraud"
+  },
+  {
+   "type": "steps",
+   "title": "\"Someone used my card\" (P10)",
+   "steps": [
+    {
+     "head": "1 · Ask",
+     "text": "Template 'Victim of fraud': name on the card, first 4 + last 4 digits (nothing else!), amount + currency, date",
+     "src": [
+      "P10.1",
+      "TP:Victim of fraud"
+     ]
+    },
+    {
+     "head": "2 · Find it",
+     "text": "Find the order with those details",
+     "src": [
+      "P10.2"
+     ]
+    },
+    {
+     "head": "3 · Act",
+     "text": "Not shipped → Fraud ticket, URGENT, to cancel. Shipped → Fraud ticket + DS ticket 'RTO'",
+     "src": [
+      "P10.3"
+     ]
+    },
+    {
+     "head": "4 · Can't find it?",
+     "text": "Send what you have to Fraud, close your case. Advise them to tell their bank too",
+     "src": [
+      "P10.4"
+     ]
+    }
+   ],
+   "notes": "PayPal: ask for their PayPal email instead of card digits. Take it seriously and never accuse anyone."
+  },
+  {
+   "type": "section",
+   "number": "4",
+   "title": "Chargebacks"
+  },
+  {
+   "type": "bullets",
+   "title": "Chargebacks (P11)",
+   "bullets": [
+    {
+     "text": "Chargeback = the customer asks their bank to reverse a payment. Once it's open, the bank decides",
+     "src": [
+      "OV:Chargeback",
+      "P11.3"
+     ]
+    },
+    {
+     "text": "We can't refund on top: they'd be paid twice",
+     "src": [
+      "P11.1"
+     ]
+    },
+    {
+     "text": "Threatening one? Explain it slows everything down. Try to solve it first; ask your Senior for ideas",
+     "src": [
+      "P11.2"
+     ]
+    },
+    {
+     "text": "Already open? The bank decides (up to 3 months). Close the case",
+     "src": [
+      "P11.3"
+     ]
+    },
+    {
+     "text": "Golden rule 2: check for a chargeback before ANY refund",
+     "src": [
+      "OV:2"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "section",
+   "number": "5",
+   "title": "Hacked accounts and the police"
+  },
+  {
+   "type": "two_col",
+   "title": "Two special cases",
+   "left_head": "Situation",
+   "right_head": "What we do",
+   "rows": [
+    {
+     "left": "Hacked account alert",
+     "right": "Account exists → 'Secure your account' template + trigger the password reset in Shopify. No account → note it and close",
+     "src": [
+      "GL:Hacked account alert"
+     ]
+    },
+    {
+     "left": "Police or authorities ask for data",
+     "right": "Never share any data. Take their name and contact and send it to the Fraud Team",
+     "src": [
+      "GL:Police or authorities"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "activity",
+   "title": "Fraud or not? You decide",
+   "bullets": [
+    {
+     "text": "Your trainer reads 5 messages. For each: which situation is it, and what's your first step?"
+    },
+    {
+     "text": "Then write the reply to one of them, using the right template"
+    },
+    {
+     "text": "Check yourself: did you avoid telling the customer they look like fraud?",
+     "src": [
+      "P9.4"
+     ]
+    }
+   ],
+   "notes": "Mix: possible cancellation email (under review), payment keeps failing (block), someone used my card (P10), 'I'll call my bank' (P11 threat), police email asking for an address."
+  },
+  {
+   "type": "section",
+   "number": "7",
+   "title": "Q&A",
+   "subtitle": "Stuck later? Ask Nimbo Buddy in #ask-nimbo"
+  }
+ ]
+}

@@ -1,0 +1,182 @@
+{
+ "session": 6,
+ "day": 2,
+ "title": "Identity check",
+ "subtitle": "Protecting every customer's data (P1)",
+ "slides": [
+  {
+   "type": "title"
+  },
+  {
+   "type": "bullets",
+   "title": "Agenda",
+   "bullets": [
+    {
+     "text": "1 · Why we check"
+    },
+    {
+     "text": "2 · When to check"
+    },
+    {
+     "text": "3 · How to check: phone, chat and email"
+    },
+    {
+     "text": "4 · Not the account holder"
+    },
+    {
+     "text": "5 · Activity: true or false?"
+    },
+    {
+     "text": "6 · Q&A"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Why we check",
+   "bullets": [
+    {
+     "text": "Golden rule 1: check the customer's identity before you look at their order or account",
+     "src": [
+      "OV:1"
+     ]
+    },
+    {
+     "text": "VIP or first-time buyer: every customer's data deserves the same protection"
+    },
+    {
+     "text": "Never share order details if the check fails",
+     "src": [
+      "P1.3"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "When do I check?",
+   "bullets": [
+    {
+     "text": "✅ Check: any question about a specific order or account",
+     "src": [
+      "P1.1",
+      "GL:Identity check"
+     ]
+    },
+    {
+     "text": "✅ Check: changing their email (then a Tech ticket), or deleting their account or data",
+     "src": [
+      "GL:Change account details",
+      "GL:Delete account / data"
+     ]
+    },
+    {
+     "text": "➖ No check: general questions (product, shipping prices…)",
+     "src": [
+      "P1.1"
+     ]
+    },
+    {
+     "text": "➖ No check: you call them on the number on their account",
+     "src": [
+      "P1.5"
+     ]
+    },
+    {
+     "text": "➖ Phone, address or name: they change it themselves in their account",
+     "src": [
+      "GL:Change account details"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "How to check",
+   "steps": [
+    {
+     "head": "Phone or chat",
+     "text": "Ask for 3 of: email · order number · billing address · shipping address · phone number · return number",
+     "src": [
+      "P1.2"
+     ]
+    },
+    {
+     "head": "Don't help",
+     "text": "Don't help them guess. Typo → ask for a different detail",
+     "src": [
+      "P1.2"
+     ]
+    },
+    {
+     "head": "Spell it",
+     "text": "Use the phonetic alphabet: A as in Alpha…",
+     "src": [
+      "P1.2"
+     ]
+    },
+    {
+     "head": "Email",
+     "text": "The sender's email must match the email on the order",
+     "src": [
+      "P1.3"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "When the check fails",
+   "bullets": [
+    {
+     "text": "Email from a different address → 'Identity check failed' template, case set to Pending. Never share order details",
+     "src": [
+      "P1.3",
+      "GL:Contact from a different email",
+      "TP:Identity check failed"
+     ]
+    },
+    {
+     "text": "The caller isn't the account holder → share nothing. Offer to email the account holder instead",
+     "src": [
+      "P1.4"
+     ]
+    },
+    {
+     "text": "Deleting data: send the privacy form link. Never delete anything yourself. Answer within 30 days by law",
+     "src": [
+      "GL:Delete account / data"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "activity",
+   "title": "True or false?",
+   "bullets": [
+    {
+     "text": "\"The customer asks about our shipping prices: I need to check their identity first.\""
+    },
+    {
+     "text": "\"They gave 2 details, close enough: I'll help them with the third.\""
+    },
+    {
+     "text": "\"Her husband is calling about her order: I can tell him where it is.\""
+    },
+    {
+     "text": "\"I called the customer on the number on their account: no check needed.\""
+    },
+    {
+     "text": "Then: spell your own email using the phonetic alphabet"
+    }
+   ],
+   "notes": "Answers: false (general question) · false (never help them guess) · false (not the account holder: offer to email her) · true (P1 step 5)."
+  },
+  {
+   "type": "section",
+   "number": "6",
+   "title": "Q&A",
+   "subtitle": "Stuck later? Ask Nimbo Buddy in #ask-nimbo"
+  }
+ ]
+}

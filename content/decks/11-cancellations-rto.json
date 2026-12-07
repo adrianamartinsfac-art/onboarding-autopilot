@@ -1,0 +1,201 @@
+{
+ "session": 11,
+ "day": 4,
+ "title": "Cancellations & RTO",
+ "subtitle": "Before it ships, after it ships, and back to origin (P3)",
+ "slides": [
+  {
+   "type": "title"
+  },
+  {
+   "type": "bullets",
+   "title": "Agenda",
+   "bullets": [
+    {
+     "text": "1 · Cancelling an order"
+    },
+    {
+     "text": "2 · Changes after ordering"
+    },
+    {
+     "text": "3 · RTO: return to origin"
+    },
+    {
+     "text": "4 · Activity: knowledge check"
+    },
+    {
+     "text": "5 · Q&A"
+    }
+   ]
+  },
+  {
+   "type": "section",
+   "number": "1",
+   "title": "Cancelling an order"
+  },
+  {
+   "type": "steps",
+   "title": "\"I want to cancel\": where is the order?",
+   "steps": [
+    {
+     "head": "Not shipped",
+     "text": "Cancel in Shopify. The refund is automatic. Template 'Cancellation done'",
+     "src": [
+      "P3.1",
+      "TP:Cancellation done"
+     ]
+    },
+    {
+     "head": "Packing",
+     "text": "Brand ticket, and wait for the OK before you promise anything. Template 'Cancellation: checking'",
+     "src": [
+      "GL:Cancel order",
+      "TP:Cancellation: checking"
+     ]
+    },
+    {
+     "head": "Shipped",
+     "text": "Can't cancel: they receive it and return it. Template 'Can't cancel: already shipped'",
+     "src": [
+      "GL:Cancel order",
+      "TP:Can't cancel: already shipped"
+     ]
+    }
+   ],
+   "notes": "Returns after a shipped order: free for Aglaia, return fee for Kairos. Kairos marketplace orders: the customer cancels on the marketplace."
+  },
+  {
+   "type": "two_col",
+   "title": "Changes after ordering",
+   "left_head": "The customer wants…",
+   "right_head": "What we do",
+   "rows": [
+    {
+     "left": "To change the address",
+     "right": "Not shipped + same country → edit in Shopify. Shipped → DS ticket to ask for a redirect (not guaranteed). Other country → cancel + new order",
+     "src": [
+      "GL:Change address"
+     ]
+    },
+    {
+     "left": "To change or add items",
+     "right": "Not possible. Not shipped → cancel + new order. Or place a second order",
+     "src": [
+      "GL:Change or add items"
+     ]
+    },
+    {
+     "left": "To upgrade to express",
+     "right": "Not possible after ordering",
+     "src": [
+      "GL:Upgrade to express"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "section",
+   "number": "3",
+   "title": "RTO: return to origin"
+  },
+  {
+   "type": "bullets",
+   "title": "What's an RTO?",
+   "bullets": [
+    {
+     "text": "The parcel goes back to the warehouse before reaching the customer",
+     "src": [
+      "OV:RTO"
+     ]
+    },
+    {
+     "text": "Why: refused, wrong address, unreachable, customs, fraud",
+     "src": [
+      "OV:RTO"
+     ]
+    },
+    {
+     "text": "Shipped? First suggest they receive it and return it: faster refund (an RTO can take 3 weeks)",
+     "src": [
+      "P3.2"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "RTO, step by step (P3)",
+   "steps": [
+    {
+     "head": "Only offer it for…",
+     "text": "Wrong address, customs documents or duties refused (Kairos outside US), fraud",
+     "src": [
+      "P3.3"
+     ]
+    },
+    {
+     "head": "Refused anyway?",
+     "text": "If the customer refuses the parcel, it becomes an RTO",
+     "src": [
+      "P3.3"
+     ]
+    },
+    {
+     "head": "DS ticket 'RTO'",
+     "text": "DS contacts the courier and creates the return in the system",
+     "src": [
+      "P3.4"
+     ]
+    },
+    {
+     "head": "Refund",
+     "text": "Only when the parcel is BACK at the warehouse. Tell them the timeline honestly. Template 'Return to origin started'",
+     "src": [
+      "P3.5",
+      "TP:Return to origin started"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "two_col",
+   "title": "RTO refunds",
+   "left_head": "AGLAIA",
+   "right_head": "KAIROS",
+   "rows": [
+    {
+     "left": "Full refund, shipping included (the customer never had the parcel)",
+     "right": "Refund minus original shipping",
+     "src": [
+      "P3.5"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "activity",
+   "title": "Knowledge check",
+   "bullets": [
+    {
+     "text": "\"Cancel my order!\" The status says packing. What do you do?"
+    },
+    {
+     "text": "\"I moved, please send it to my new flat in another country.\" It's not shipped yet."
+    },
+    {
+     "text": "\"I don't want it anymore, I'll just refuse it.\" It's out for delivery."
+    },
+    {
+     "text": "\"Customs wants me to pay duties.\" Kairos order, shipped to Germany."
+    }
+   ],
+   "notes": "Answers: Brand ticket, no promise yet · other country → cancel + new order · suggest receiving and returning it (faster refund); refused → RTO · DDU: duties are theirs; refuses → RTO, refund minus original shipping."
+  },
+  {
+   "type": "section",
+   "number": "5",
+   "title": "Q&A",
+   "subtitle": "Stuck later? Ask Nimbo Buddy in #ask-nimbo"
+  }
+ ]
+}

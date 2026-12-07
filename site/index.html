@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Onboarding Autopilot</title>
+<meta name="description" content="A Slack buddy that answers only from the playbook, plus a /new-hire flow that builds the whole class setup before Day 1. A portfolio project by Adriana Martins.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Tinos:ital,wght@0,400;0,700;1,400&family=IBM+Plex+Mono:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+  /* Hacker cute: white page, black mono, hot pink, terminal green, pixel headings. */
+  :root { --bg:#ffffff; --fg:#111111; --muted:#3a3a3a; --pink:#00a35c; --hi:#7cffb2; --green:#7cffb2; --ink:#111111; --card:#ffffff; --codebg:#111111; }
+  @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+    --bg:#0d0d0f; --fg:#f2f2f2; --muted:#c4c4c8; --pink:#3ddc84; --hi:#7cffb2; --green:#7cffb2; --ink:#f2f2f2; --card:#151518; --codebg:#26262b; } }
+  :root[data-theme="dark"] { --bg:#0d0d0f; --fg:#f2f2f2; --muted:#c4c4c8; --pink:#3ddc84; --hi:#7cffb2; --green:#7cffb2; --ink:#f2f2f2; --card:#151518; --codebg:#26262b; }
+  * { box-sizing:border-box; }
+  html { -webkit-text-size-adjust:100%; overflow-x:clip; }
+  body { margin:0; overflow-x:clip; background:var(--bg); color:var(--fg); font:400 15.5px/1.75 "IBM Plex Mono",ui-monospace,monospace; }
+  main { max-width:880px; margin:0 auto; padding:56px 20px 48px; }
+  a { color:var(--pink); text-decoration-thickness:2px; text-underline-offset:3px; }
+  code { background:var(--codebg); color:var(--green); padding:1px 6px; font:600 .95em "IBM Plex Mono",monospace; }
+  ::selection { background:var(--hi); color:#111; }
+
+  .hero { margin:0 0 40px; }
+  .spark { display:none; }
+  .kicker { display:inline-block; background:var(--ink); color:var(--bg); padding:4px 10px; font-size:13px; }
+  .cursor { display:inline-block; width:.55em; height:1em; background:var(--pink); vertical-align:-.15em; margin-left:4px; animation:blink 1s steps(1) infinite; }
+  @keyframes blink { 50% { opacity:0; } }
+  @media (prefers-reduced-motion: reduce) { .cursor { animation:none; } }
+  h1 { font:400 clamp(48px,9vw,84px)/.95 "Times New Roman",Tinos,Times,serif; letter-spacing:-.025em; margin:24px 0 26px; }
+  h1 .word { display:block; font-style:italic; }
+  .lead { font-size:17px; max-width:680px; margin:0; }
+  .lead em { font-style:normal; background:var(--hi); color:#111; padding:0 5px; }
+
+  .demo { margin:0 0 40px; }
+  .demo video { width:100%; display:block; border:2px solid var(--ink); box-shadow:8px 8px 0 var(--pink); background:#000; }
+  .demo figcaption { font-size:13px; color:var(--muted); margin-top:16px; }
+  .demo figcaption::before { content:"// "; color:var(--pink); font-weight:600; }
+
+  .grid { display:grid; gap:20px; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); margin:8px 0 48px; }
+  .card { background:var(--card); border:2px solid var(--ink); padding:20px; box-shadow:6px 6px 0 var(--pink); transition:transform .12s, box-shadow .12s; }
+  .card:hover { transform:translate(-2px,-2px); box-shadow:8px 8px 0 var(--pink); }
+  .card h2 { font:400 22px/1.2 "Times New Roman",Tinos,Times,serif; letter-spacing:-.01em; margin:0 0 10px; }
+  .card p { margin:0; color:var(--muted); font-size:14px; }
+
+  h3 { font:400 34px/1.1 "Times New Roman",Tinos,Times,serif; letter-spacing:-.02em; margin:52px 0 16px; }
+  h3::before { content:"> "; color:var(--pink); font:600 .6em "IBM Plex Mono",monospace; vertical-align:.25em; }
+  ul { padding-left:0; list-style:none; margin:0; }
+  li { padding:7px 0 7px 26px; position:relative; }
+  li::before { content:"■"; position:absolute; left:2px; color:var(--pink); font-size:11px; top:9px; }
+  li strong { font-weight:600; }
+  p { margin:0 0 14px; }
+
+  .stack { display:flex; flex-wrap:wrap; gap:8px; margin:0; }
+  .pill { border:2px solid var(--ink); padding:4px 10px; font-size:12.5px; }
+  .pill:nth-child(odd) { background:var(--ink); color:var(--green); border-color:var(--ink); }
+
+  .note { margin:44px 0 0; padding:14px 18px; border:2px dashed var(--ink); color:var(--muted); font-size:14px; }
+  footer { margin-top:52px; padding-top:16px; border-top:2px solid var(--ink); display:flex; justify-content:space-between; gap:16px; flex-wrap:wrap; font-size:13px; }
+  footer span { font:italic 400 19px "Times New Roman",Tinos,Times,serif; }
+  footer span::after { content:" ▮"; color:var(--pink); font-style:normal; }
+  @media (max-width:640px) { main { padding-top:36px; } .lead { font-size:16px; } }
+</style>
+</head>
+<body>
+<main>
+  <section class="hero">
+  <span class="spark s1" aria-hidden="true">✦</span><span class="spark s2" aria-hidden="true">✧</span><span class="spark s3" aria-hidden="true">✦</span>
+  <div class="kicker">&gt; portfolio_project · CX enablement × AI<span class="cursor"></span></div>
+  <h1>Onboarding <span class="word">Autopilot</span></h1>
+  <p class="lead">New customer care agents drown in policy docs. Trainers drown in admin. Onboarding Autopilot fixes both: a Slack buddy that answers from the playbook (and <em>only</em> the playbook), and one <code>/new-hire</code> form that sets up the whole onboarding by itself.</p>
+  </section>
+
+  <figure class="demo">
+    <video controls muted playsinline preload="metadata" poster="media/nimbo-new-hire-poster.jpg" aria-label="Demo: one /new-hire form sets up a whole onboarding">
+      <source src="media/nimbo-new-hire-demo.mp4" type="video/mp4">
+    </video>
+    <figcaption>One <code>/new-hire</code> form, start to finish (1 min, no sound). Demo data: Nimbo is fictional.</figcaption>
+  </figure>
+
+  <figure class="demo">
+    <video controls muted playsinline preload="metadata" poster="media/nimbo-buddy-poster.jpg" aria-label="Demo: the Slack buddy answers from the playbook, links the slide, and refuses to guess">
+      <source src="media/nimbo-buddy-demo.mp4" type="video/mp4">
+    </video>
+    <figcaption>The buddy: answers from the playbook, links the exact slide, never guesses (50 s, no sound).</figcaption>
+  </figure>
+
+  <div class="grid">
+    <div class="card"><h2>🤖 A buddy that knows when to stop</h2><p>Answers new hires in Slack from 98 situations, 16 processes and 69 templates, then points to the exact training slide where it was taught. Not in the playbook? "Ask your trainer", never a guess. 31/31 on its exam, prompt-injection attempts included.</p></div>
+    <div class="card"><h2>📝 One form, zero admin</h2><p><code>/new-hire</code> creates the class channel and builds the onboarding plan around each new hire: the brands they're trained on, the tools they need, their channels. Then it opens the access tickets in Jira, makes the Zoom rooms, sends the calendar invites and asks the supervisor to confirm. Then a tip of the day lands every morning.</p></div>
+    <div class="card"><h2>📚 Training decks that can't drift</h2><p>17 decks written <em>from</em> the playbook, every slide citing its source. An automated check reads every fact against the guidelines: 366/366 match. Change a rule, and you know which decks to re-check.</p></div>
+    <div class="card"><h2>🔒 Built like it's going to prod</h2><p>No open ports (Slack Socket Mode). Least-privilege access everywhere: the bot only sees the Google files it created. Trainer-only commands, sanitised input, a one-command health check.</p></div>
+  </div>
+
+  <h3>What one form does</h3>
+  <ul>
+    <li><strong>Class sheet:</strong> new joiners, an access checklist with only the tools each hire needs, attendance with real dates, a brand-aware 10-day training plan, results with automatic status, and links to every deck.</li>
+    <li><strong>Access:</strong> one Jira ticket per tool, IT and brand, with the request already written. The sheet ticks itself.</li>
+    <li><strong>Meetings:</strong> Zoom training room and Meet the Team, plus the Google Calendar invites for the new hire, supervisor and buddy.</li>
+    <li><strong>People:</strong> the supervisor confirms with one button. No answer in 2 business days? A reminder.</li>
+  </ul>
+
+  <h3>Why this exists</h3>
+  <p>Built by a customer care trainer, for the two problems every onboarding has: the same questions over and over, and the same admin every single class. The answers already live in the playbook, and the admin already follows a checklist. Both are perfect jobs for an AI and a bot. The rule throughout: the AI only says what the playbook says, and every claim is tested.</p>
+
+  <h3>What's next</h3>
+  <ul>
+    <li><strong>Early warning:</strong> quiz scores plus buddy questions flag a struggling trainee on Day 3, not Day 10.</li>
+    <li><strong>A playbook that learns:</strong> questions the buddy couldn't answer become draft guideline updates for the trainer to approve.</li>
+    <li><strong>Meet the team, scheduled:</strong> free/busy checks to find a slot everyone can make.</li>
+  </ul>
+
+  <h3>Stack</h3>
+  <p class="stack"><span class="pill">Python</span><span class="pill">Slack Bolt · Socket Mode</span><span class="pill">Claude API + prompt caching</span><span class="pill">LLM evals</span><span class="pill">Google Sheets · Slides · Calendar</span><span class="pill">Jira API</span><span class="pill">Zoom API</span><span class="pill">built with Claude Code</span></p>
+
+  <p class="note">Nimbo and its brands, Aglaia and Kairos, are fictional companies created for this project. No real customer or employee data is used.</p>
+
+  <footer>
+    <span>By Adriana Martins</span>
+    <a href="privacy.html">Privacy policy</a>
+  </footer>
+</main>
+</body>
+</html>

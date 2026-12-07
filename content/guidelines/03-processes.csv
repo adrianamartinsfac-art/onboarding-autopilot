@@ -1,0 +1,80 @@
+Process,Step,What to do,Who
+P1 · Identity check,1,"Needed whenever you open Shopify for their order or account. Not needed for general questions (product, shipping prices…).",Agent
+P1 · Identity check,2,Phone or chat: ask for 3 of these: email · order number · billing address · shipping address · phone number · return number. Don't help them guess. Typo → ask for a different detail. Use the phonetic alphabet (A as in Alpha…).,Agent
+P1 · Identity check,3,Email: the sender's email must match the email on the order. No match → send the 'Identity check failed' template and set the case to 'Pending' (waiting for the customer). Never share order details.,Agent
+P1 · Identity check,4,Caller isn't the account holder → share nothing. Offer to email the account holder instead.,Agent
+P1 · Identity check,5,You call them on the number on their account → no check needed. Say the call is recorded.,Agent
+P2 · Processing or delayed?,1,Find the order date and time. After 18:00 (brand's local time) = counts from the next business day. Weekends and holidays don't count. Pre-orders count from the date on the product page.,Agent → Brand / DS
+P2 · Processing or delayed?,2,Compare with the processing time: Aglaia 2 business days · Kairos 3. Inside it = still processing: reassure and give the expected date.,Agent → Brand / DS
+P2 · Processing or delayed?,3,Not shipped after that → Brand ticket: 'Is it in stock and when will it ship?',Agent → Brand / DS
+P2 · Processing or delayed?,4,"Shipped, no tracking movement: 1–4 business days reassure · 5–6 business days DS ticket 'Tracking check' · 7+ business days → P4. Customs hold with no update for 3 business days → DS ticket.",Agent → Brand / DS
+P2 · Processing or delayed?,5,Tell the customer the next step and WHEN you'll update them. Follow up by email. Real delay → brand compensation (Aglaia 10% code · Kairos express cost if paid).,Agent → Brand / DS
+P3 · Cancellation & RTO,1,Not shipped → cancel in Shopify. Refund is automatic.,Agent → DS
+P3 · Cancellation & RTO,2,Shipped → first suggest they receive it and return it: faster refund (an RTO can take 3 weeks).,Agent → DS
+P3 · Cancellation & RTO,3,"Only offer RTO for: wrong address, customs documents or duties refused (Kairos outside US), fraud. Customer refuses the parcel anyway → it becomes an RTO.",Agent → DS
+P3 · Cancellation & RTO,4,RTO → DS ticket 'RTO'. DS contacts the courier and creates the return in the system.,Agent → DS
+P3 · Cancellation & RTO,5,"Refund only when the parcel is BACK at the warehouse. Aglaia: full refund, shipping included (the customer never had the parcel). Kairos: minus original shipping. Tell them the timeline honestly.",Agent → DS
+P4 · Lost package,1,"Check Shopify for a chargeback. Yes → P11, stop here.",Agent → Brand / DS
+P4 · Lost package,2,"No pick-up scan 3+ business days after the label was created → Brand ticket 'Was it shipped?'. Shipped → DS ticket 'Investigation'. Not shipped → cancel or wait, as the brand says.",Agent → Brand / DS
+P4 · Lost package,3,Pick-up scan but no movement for 7+ business days → DS ticket 'Investigation'.,Agent → Brand / DS
+P4 · Lost package,4,"Shows delivered: check the POD. UPS → is there a photo? Ask if they recognise the place, and check Access Points. FedEx → the address on the POD matches the shipping address = we can't investigate; explain kindly.",Agent → Brand / DS
+P4 · Lost package,5,"Ask them to check with neighbours, building reception and family. Still missing → DS ticket 'Investigation'. DS answers within 5 business days.",Agent → Brand / DS
+P4 · Lost package,6,DS outcome positive → DS asks Refunds for the refund (or reship if the customer prefers and it's in stock). Negative → explain kindly; customer disagrees → Senior.,Agent → Brand / DS
+P4 · Lost package,7,"AGLAIA CIRCLE: order under €2,000 and fewer than 3 goodwills in the last 12 months → you can ask for the refund straight away (Refund ticket, reason 'Lost parcel'). Otherwise → Senior approval.",Agent → Brand / DS
+P5 · Missing item / empty box,1,Check Shopify for a chargeback. Yes → P11.,Agent → Brand / DS
+P5 · Missing item / empty box,2,Make sure the item wasn't cancelled and isn't in a second parcel (check every AWB on the order).,Agent → Brand / DS
+P5 · Missing item / empty box,3,"Ask for photos: outer box (all sides), label, inside.",Agent → Brand / DS
+P5 · Missing item / empty box,4,Box damaged or re-taped → DS ticket 'Investigation'.,Agent → Brand / DS
+P5 · Missing item / empty box,5,Box looks fine → Brand ticket 'Was everything shipped?'. Brand says yes → DS ticket (they check the parcel weight). Note: UPS only investigates if the box is damaged.,Agent → Brand / DS
+P5 · Missing item / empty box,6,Positive outcome → refund or reship (if in stock). AGLAIA CIRCLE: same exception as P4 step 7.,Agent → Brand / DS
+P6 · Lost return,1,"Same idea as P4, but the customer sent it and the warehouse should receive it. Check for a chargeback first.",Agent → DS / Brand
+P6 · Lost return,2,No pick-up scan → ask for the drop-off or pickup receipt. No receipt → Senior.,Agent → DS / Brand
+P6 · Lost return,3,Pick-up scan but not arrived after 7 business days without movement → DS ticket 'Investigation'.,Agent → DS / Brand
+P6 · Lost return,4,"Delivered to the warehouse but not accepted after 3 business days → Brand ticket. AGLAIA, order under €1,000 → you can ask for the refund early (Refund ticket). Circle → same exception as P4 step 7.",Agent → DS / Brand
+P7 · Where is my refund?,1,Check Shopify and the returns tool (Aglaia returns portal / Kairos: Loop): was the return accepted? Was the order really cancelled? Was a manual refund already asked for?,Agent
+P7 · Where is my refund?,2,"Refund done → share the proof (screenshot from Shopify). The money takes up to 10 business days to appear, depending on the bank.",Agent
+P7 · Where is my refund?,3,Refund done more than 10 business days ago → the customer must ask their bank. Give them the proof. No escalation needed.,Agent
+P7 · Where is my refund?,4,Not refunded yet → find out why (still travelling? not accepted?) and tell them the next step + date.,Agent
+P7 · Where is my refund?,5,Refunds always go to the original payment method. We can't change it.,Agent
+P8 · Manual refund request,1,Check the brand rule allows it (Guidelines) and it's within your goodwill limit (Overview). Above → Senior.,Agent → Refunds
+P8 · Manual refund request,2,"Check Shopify for a chargeback. Yes → P11, no refund.",Agent → Refunds
+P8 · Manual refund request,3,Salesforce → CC (child case) 'Refund'. Reason: Goodwill · Promo code · Price match · Faulty · Wrong item · Damaged · Missing item · Duties · Lost parcel · Other. Write the amount or %.,Agent → Refunds
+P8 · Manual refund request,4,Tell the customer: up to 10 business days to see it. Log the goodwill on the customer.,Agent → Refunds
+"P9 · Payment check, blocked account, payment failed",1,"Order cancelled by the payment check → it can't be brought back. Refund is automatic (up to 10 business days). Ask them to check with their bank, then order again.",Agent → Fraud
+"P9 · Payment check, blocked account, payment failed",2,Order 'under review' → Fraud answers within 24 business hours. After that → Fraud ticket.,Agent → Fraud
+"P9 · Payment check, blocked account, payment failed",3,Payment keeps failing → check Shopify for a block → Fraud ticket. Answer within 24 business hours (Friday → Monday).,Agent → Fraud
+"P9 · Payment check, blocked account, payment failed",4,Never tell a customer they look like fraud. It's 'a standard security check to protect them'.,Agent → Fraud
+P10 · Victim of fraud,1,Take it seriously. Send the 'Victim of fraud' template asking for: name on the card · first 4 and last 4 digits (nothing else!) · amount + currency · date. PayPal → their PayPal email instead of the digits.,Agent → Fraud / DS
+P10 · Victim of fraud,2,Find the order with those details.,Agent → Fraud / DS
+P10 · Victim of fraud,3,"Not shipped → Fraud ticket, URGENT, to cancel. Shipped → Fraud ticket + DS ticket 'RTO'.",Agent → Fraud / DS
+P10 · Victim of fraud,4,Can't find it → send what you have to Fraud and close your case. Advise them to also tell their bank.,Agent → Fraud / DS
+P10 · Victim of fraud,5,"The person who used the stolen card contacts us → 'the parcel is coming back to us because of a payment issue, please contact your bank'. Nothing more.",Agent → Fraud / DS
+P11 · Chargeback,1,A chargeback = the bank has the case now. We can't refund on top (they'd be paid twice).,Agent → Fraud
+P11 · Chargeback,2,Customer threatens a chargeback → explain it slows everything down and we can't help once it's open. Try to solve it first; ask your Senior for ideas.,Agent → Fraud
+P11 · Chargeback,3,Chargeback already open → the bank decides (can take up to 3 months). Updates come from their bank. Close the case.,Agent → Fraud
+P11 · Chargeback,4,"Customer cancels the chargeback and sends proof → send it to Fraud. If OK, we can refund.",Agent → Fraud
+P12 · Quality complaint,1,How long since delivery? EU: 2 years · UK: 1 year · US & rest of world: 6 months.,Agent → Senior
+P12 · Quality complaint,2,Inside that time → ask for clear photos of the problem → send to your Senior.,Agent → Senior
+P12 · Quality complaint,3,Senior says quality issue → full refund (with return) OR 5–10% to keep it and repair it locally.,Agent → Senior
+P12 · Quality complaint,4,Senior says wear and tear → explain kindly with the 'Wear and tear' template. Customer disagrees → a second Senior's opinion.,Agent → Senior
+P12 · Quality complaint,5,Outside that time → wear and tear. Exception: the designer's own warranty (some bags) → photos to your Senior.,Agent → Senior
+P13 · Escalation,1,"Emotion is NOT a reason to escalate (angry, wants a manager, threatens). The CASE is.",Agent → Senior
+P13 · Escalation,2,"First: Listen → Validate → Explain → Offer what you CAN do → Say what happens next. Say 'here's what I can do', never 'that's our policy'.",Agent → Senior
+P13 · Escalation,3,Escalate only if: it's outside your role or tools · the process is done and it's still not solved · it needs an exception · the guideline says so.,Agent → Senior
+P13 · Escalation,4,On a call: Slack #cs_help → workflow 'Live call help' (a Senior listens and helps you on Slack).,Agent → Senior
+P13 · Escalation,5,"No Senior free, or a written case → workflow 'Escalation' with all details. Tell the customer a Senior replies within 24 business hours. Send the 'Escalation: Senior will contact' template. Assign the case to that Senior.",Agent → Senior
+P14 · Rude or abusive customer,1,"Rude (swearing): warning 1 → ""I'd like to help you, but please don't speak to me like that.""",Agent → Senior
+P14 · Rude or abusive customer,2,"Warning 2 → ""If this continues, I'll need to end the call.""",Agent → Senior
+P14 · Rude or abusive customer,3,"Third time → ""I'm ending this call now. I'll keep helping you by email."" Then tell your Senior.",Agent → Senior
+P14 · Rude or abusive customer,4,"Abusive (personal insults, threats): 1 warning, then end the call.",Agent → Senior
+P14 · Rude or abusive customer,5,Take a short break after a hard call. Your Senior is there for you too 💛,Agent → Senior
+P15 · Phone call basics,1,Open: brand greeting (Overview) → ask their name → use it during the call.,Agent
+P15 · Phone call basics,2,"Hold: ask permission, max 2 minutes. Come back, thank them, offer more hold or a call back.",Agent
+P15 · Phone call basics,3,Close: repeat the solution and get their YES. Then explain the next steps until they're clear.,Agent
+P15 · Phone call basics,4,"Transfer: explain why. Language teams: ES, FR, DE, IT, PT. Colleague not free → help them yourself.",Agent
+P15 · Phone call basics,5,"Outbound: introduce yourself + brand, say the call is recorded. No ID check on the account's number. Always log it and send a follow-up email.",Agent
+P16 · Logging & child cases,1,Every contact goes in Salesforce. Existing case for the same issue → add to it. New issue → new case.,Agent
+P16 · Logging & child cases,2,Call log: customer name · what they asked · what you did · next step.,Agent
+P16 · Logging & child cases,3,"Need another team → CC (child case) from the case (DS, Refund, Fraud, Brand, Tech). Check first that one isn't already open. Put the case 'On hold'.",Agent
+P16 · Logging & child cases,4,Answer from the team → update the customer the same day.,Agent
+P16 · Logging & child cases,5,"Two cases about the same issue → answer in the oldest, link and close the new one.",Agent

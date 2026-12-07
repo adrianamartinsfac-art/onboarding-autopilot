@@ -1,0 +1,334 @@
+{
+ "session": 1,
+ "day": 1,
+ "title": "Welcome!",
+ "subtitle": "Expectations, who we are and how we work",
+ "slides": [
+  {
+   "type": "title"
+  },
+  {
+   "type": "bullets",
+   "title": "Agenda",
+   "bullets": [
+    {
+     "text": "1 · Let's get to know each other"
+    },
+    {
+     "text": "2 · How we train together"
+    },
+    {
+     "text": "3 · Who we are"
+    },
+    {
+     "text": "4 · How we handle contacts"
+    },
+    {
+     "text": "5 · The teams around us"
+    },
+    {
+     "text": "6 · Q&A"
+    }
+   ]
+  },
+  {
+   "type": "section",
+   "number": "1",
+   "title": "Let's get to know each other"
+  },
+  {
+   "type": "activity",
+   "title": "Who are you?",
+   "bullets": [
+    {
+     "text": "Your name, and how you like to be called",
+     "src": [
+      "CL:14"
+     ]
+    },
+    {
+     "text": "Your pronouns",
+     "src": [
+      "CL:14"
+     ]
+    },
+    {
+     "text": "Any customer care experience?",
+     "src": [
+      "CL:14"
+     ]
+    },
+    {
+     "text": "Your favourite brand",
+     "src": [
+      "CL:14"
+     ]
+    },
+    {
+     "text": "A fun fact about you",
+     "src": [
+      "CL:14"
+     ]
+    }
+   ],
+   "notes": "Go first yourself: it sets the tone. Keep it to about 1 minute each."
+  },
+  {
+   "type": "section",
+   "number": "2",
+   "title": "How we train together"
+  },
+  {
+   "type": "bullets",
+   "title": "Training expectations",
+   "bullets": [
+    {
+     "text": "Camera on, and mute when you're not speaking",
+     "src": [
+      "CL:15"
+     ]
+    },
+    {
+     "text": "Be on time, and back on time after breaks: breaks follow the schedule",
+     "src": [
+      "CL:15"
+     ]
+    },
+    {
+     "text": "Phone away during sessions",
+     "src": [
+      "CL:15"
+     ]
+    },
+    {
+     "text": "Training hours: 09:00–18:00, Monday to Friday, for everyone. Your own schedule starts after go-live (Day 11)",
+     "src": [
+      "NH:During training"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Attendance",
+   "bullets": [
+    {
+     "text": "Attendance is confirmed by email every day",
+     "src": [
+      "CL:16"
+     ]
+    },
+    {
+     "text": "Any absence needs a justification",
+     "src": [
+      "CL:16"
+     ]
+    },
+    {
+     "text": "No unjustified absences",
+     "src": [
+      "CL:16"
+     ]
+    },
+    {
+     "text": "Not sure about something? Don't guess: ask your trainer (during onboarding) or your Senior in #cs_help",
+     "src": [
+      "OV:6"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Your people and your channels",
+   "bullets": [
+    {
+     "text": "Today you'll find out who your supervisor and your buddy are",
+     "src": [
+      "CL:17"
+     ]
+    },
+    {
+     "text": "Slack: your class channel, #cs_all, #cs_news, #cs_help and #ask-nimbo",
+     "src": [
+      "CL:18"
+     ]
+    },
+    {
+     "text": "#ask-nimbo is the AI buddy: ask it anything. #cs_help is where the Seniors help",
+     "src": [
+      "OV:Slack"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "section",
+   "number": "3",
+   "title": "Who we are"
+  },
+  {
+   "type": "bullets",
+   "title": "Nimbo in one minute",
+   "bullets": [
+    {
+     "text": "Nimbo: an e-commerce platform based in Lisbon. We run websites, warehouses and customer care for fashion brands",
+     "src": [
+      "OV:Nimbo"
+     ]
+    },
+    {
+     "text": "We are Nimbo Customer Care, helping the customers of 2 brands: Aglaia and Kairos",
+     "src": [
+      "OV:Our team"
+     ]
+    },
+    {
+     "text": "Aglaia: a luxury multi-brand boutique. Designer clothes, bags, shoes and accessories",
+     "src": [
+      "OV:What"
+     ]
+    },
+    {
+     "text": "Kairos: a sneaker & streetwear resale marketplace. Every pair is authenticated before it ships",
+     "src": [
+      "OV:What"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "section",
+   "number": "4",
+   "title": "How we handle contacts"
+  },
+  {
+   "type": "bullets",
+   "title": "Phone, chat and email",
+   "bullets": [
+    {
+     "text": "Phone and chat: Monday to Friday, 9:00–20:00 (Lisbon time). Closed at weekends",
+     "src": [
+      "OV:Opening hours"
+     ]
+    },
+    {
+     "text": "Emails: answered within 1 business day",
+     "src": [
+      "OV:Opening hours"
+     ]
+    },
+    {
+     "text": "English for everyone. Spanish, French, German, Italian and Portuguese: transfer to the language teams",
+     "src": [
+      "OV:Languages"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "section",
+   "number": "5",
+   "title": "The teams around us"
+  },
+  {
+   "type": "two_col",
+   "title": "Who does what",
+   "left_head": "Team",
+   "right_head": "When we contact them",
+   "rows": [
+    {
+     "left": "Delivery Support (DS)",
+     "right": "Anything with a courier: tracking checks, investigations, lost parcels, RTO",
+     "src": [
+      "OV:Delivery Support (DS)"
+     ]
+    },
+    {
+     "left": "Refunds Team",
+     "right": "Every manual refund (goodwill, price match, promo code, lost parcel…)",
+     "src": [
+      "OV:Refunds Team"
+     ]
+    },
+    {
+     "left": "Fraud Team",
+     "right": "Blocked accounts, payment checks, victims of fraud, chargebacks",
+     "src": [
+      "OV:Fraud Team"
+     ]
+    },
+    {
+     "left": "Brand Contact",
+     "right": "Stock, 'was it shipped?', cancellations in packing, exceptions",
+     "src": [
+      "OV:Brand Contact"
+     ]
+    },
+    {
+     "left": "Tech Support",
+     "right": "Website bugs, login problems, changing a customer's email",
+     "src": [
+      "OV:Tech Support"
+     ]
+    },
+    {
+     "left": "Seniors & Supervisors",
+     "right": "Escalations, exceptions above your limits, live call help",
+     "src": [
+      "OV:Seniors & Supervisors"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Our 6 golden rules",
+   "bullets": [
+    {
+     "text": "1 · Check the customer's identity before you look at their order (P1)",
+     "src": [
+      "OV:1"
+     ]
+    },
+    {
+     "text": "2 · Check for a chargeback before ANY refund (P11)",
+     "src": [
+      "OV:2"
+     ]
+    },
+    {
+     "text": "3 · Never promise what you don't control",
+     "src": [
+      "OV:3"
+     ]
+    },
+    {
+     "text": "4 · Log every contact in Salesforce",
+     "src": [
+      "OV:4"
+     ]
+    },
+    {
+     "text": "5 · Always say the next step and WHEN. Then keep that promise",
+     "src": [
+      "OV:5"
+     ]
+    },
+    {
+     "text": "6 · Not in the guidelines? Don't guess: ask",
+     "src": [
+      "OV:6"
+     ]
+    }
+   ],
+   "notes": "Don't explain them all in depth today: each one comes back in its own session."
+  },
+  {
+   "type": "section",
+   "number": "6",
+   "title": "Q&A",
+   "subtitle": "Stuck later? Ask Nimbo Buddy in #ask-nimbo"
+  }
+ ]
+}

@@ -1,0 +1,204 @@
+{
+ "session": 7,
+ "day": 2,
+ "title": "Phone tone of voice",
+ "subtitle": "Greeting, hold, transfer, closing and outbound calls",
+ "slides": [
+  {
+   "type": "title"
+  },
+  {
+   "type": "bullets",
+   "title": "Agenda",
+   "bullets": [
+    {
+     "text": "1 · Two brands, two voices"
+    },
+    {
+     "text": "2 · Opening a call"
+    },
+    {
+     "text": "3 · Hold and transfer"
+    },
+    {
+     "text": "4 · Closing a call"
+    },
+    {
+     "text": "5 · Calls you make"
+    },
+    {
+     "text": "6 · Activity: role play"
+    },
+    {
+     "text": "7 · Q&A"
+    }
+   ]
+  },
+  {
+   "type": "two_col",
+   "title": "Two brands, two voices",
+   "left_head": "AGLAIA",
+   "right_head": "KAIROS",
+   "rows": [
+    {
+     "left": "Luxury clients, many VIPs: warm, personal, expert service",
+     "right": "Mostly US sneakerheads: fast, efficient, product-expert service",
+     "src": [
+      "OV:Customers"
+     ]
+    },
+    {
+     "left": "Warm, elegant, personal. Use their name. Never rushed",
+     "right": "Friendly, confident, quick. Show you know the product",
+     "src": [
+      "OV:Tone of voice"
+     ]
+    },
+    {
+     "left": "\"Welcome to Aglaia, my name is ___. How may I help you today?\"",
+     "right": "\"Thanks for calling Kairos, my name is ___. How can I help?\"",
+     "src": [
+      "OV:Phone greeting"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Opening a call",
+   "bullets": [
+    {
+     "text": "Use the brand greeting",
+     "src": [
+      "P15.1",
+      "OV:Phone greeting"
+     ]
+    },
+    {
+     "text": "Ask the customer's name, and use it during the call",
+     "src": [
+      "P15.1"
+     ]
+    },
+    {
+     "text": "Need to open their order or account? Identity check first (P1)",
+     "src": [
+      "P1.1"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "two_col",
+   "title": "Hold and transfer",
+   "left_head": "Placing on hold",
+   "right_head": "Transferring",
+   "rows": [
+    {
+     "left": "Ask first: \"May I place you on a short hold?\"",
+     "right": "Explain why you're transferring",
+     "src": [
+      "GL:Placing on hold",
+      "GL:Transferring a call"
+     ]
+    },
+    {
+     "left": "Max 2 minutes",
+     "right": "Language teams: ES, FR, DE, IT, PT",
+     "src": [
+      "P15.2",
+      "P15.4"
+     ]
+    },
+    {
+     "left": "Come back, thank them, offer more hold or a call back",
+     "right": "Colleague not free → help them yourself",
+     "src": [
+      "P15.2",
+      "P15.4"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Closing a call",
+   "bullets": [
+    {
+     "text": "Repeat the solution and get their YES",
+     "src": [
+      "P15.3"
+     ]
+    },
+    {
+     "text": "Explain the next steps until they're clear",
+     "src": [
+      "P15.3"
+     ]
+    },
+    {
+     "text": "Golden rule 5: say WHEN they'll hear from us. Then keep that promise",
+     "src": [
+      "OV:5"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Calls you make (outbound)",
+   "bullets": [
+    {
+     "text": "When: to clarify, to calm a frustrated customer, or when they asked",
+     "src": [
+      "GL:Calling a customer"
+     ]
+    },
+    {
+     "text": "Introduce yourself + the brand, and say the call is recorded",
+     "src": [
+      "P15.5"
+     ]
+    },
+    {
+     "text": "No identity check when you call the number on their account",
+     "src": [
+      "P15.5"
+     ]
+    },
+    {
+     "text": "Log it and send a follow-up email (template 'After a call')",
+     "src": [
+      "P15.5",
+      "TP:After a call"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "activity",
+   "title": "Role play: one call, start to finish",
+   "bullets": [
+    {
+     "text": "In pairs: one customer, one agent. Pick a brand and use its greeting and tone"
+    },
+    {
+     "text": "Include a hold (with permission) and a clear close with the next step",
+     "src": [
+      "P15.2",
+      "P15.3"
+     ]
+    },
+    {
+     "text": "Swap roles and brands. The class gives feedback: what made it sound Aglaia, or Kairos?"
+    }
+   ]
+  },
+  {
+   "type": "section",
+   "number": "7",
+   "title": "Q&A",
+   "subtitle": "Stuck later? Ask Nimbo Buddy in #ask-nimbo"
+  }
+ ]
+}
